@@ -1,6 +1,6 @@
 # Umrah Companion
 
-Umrah Companion is a Flutter app for planning a pilgrimage to Makkah and Madinah. The guide, duas, trip itinerary, prayer journal and place directory work offline. Plans and checklists are saved on the device.
+Umrah Companion is an open-source Umrah guide and trip planner for Android and iOS, built with Flutter and Dart. It helps pilgrims plan their days in Makkah (Mecca) and Madinah (Medina). The guide, duas, trip itinerary, prayer journal and place directory work offline. Plans and checklists are saved on the device.
 
 ## What you can do
 
@@ -8,6 +8,10 @@ Umrah Companion is a Flutter app for planning a pilgrimage to Makkah and Madinah
 - Attach a shopping checklist to a stop, find nearby amenities and open walking directions on the in-app map. Online tiles and walking directions need a network connection. Route requests send the start and destination coordinates to the routing service.
 - Follow the Umrah rites, browse optional amaal with references, and record prayers on a calendar.
 - Try the manual Tawaf counter, experimental GPS circuit detection and Dhul Hulayfah road reminders.
+
+## Contribute
+
+You can help by correcting a place on the map, checking a reference in the guide, or writing a Flutter test. The contributor guide points to the files for each task. [Good first issues](https://github.com/Talha-Ashraf420/umrah-companion/labels/good%20first%20issue) · [How to contribute](CONTRIBUTING.md)
 
 ## Run locally
 
