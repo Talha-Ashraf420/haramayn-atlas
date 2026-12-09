@@ -1,0 +1,2256 @@
+{
+ "attribution": "© OpenStreetMap contributors",
+ "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "source": "https://www.openstreetmap.org/copyright",
+ "retrieved": "2026-12-10",
+ "places": [
+  {
+   "city": "Makkah",
+   "name": "Albaik",
+   "category": "Food",
+   "lat": 21.421189,
+   "lon": 39.821757,
+   "osm": "node/4624069595"
+  },
+  {
+   "city": "Makkah",
+   "name": "Food outlet",
+   "category": "Food",
+   "lat": 21.419953,
+   "lon": 39.823821,
+   "osm": "node/4856137346"
+  },
+  {
+   "city": "Makkah",
+   "name": "Burger King - Holy Mosque",
+   "category": "Food",
+   "lat": 21.41995,
+   "lon": 39.824154,
+   "osm": "node/4856145638"
+  },
+  {
+   "city": "Makkah",
+   "name": "Food outlet",
+   "category": "Food",
+   "lat": 21.419649,
+   "lon": 39.823971,
+   "osm": "node/4856173496"
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Haram Emergency Hospital",
+   "category": "Medical care",
+   "lat": 21.426707,
+   "lon": 39.823266,
+   "osm": "node/5075704816"
+  },
+  {
+   "city": "Makkah",
+   "name": "Ajyad Emergency Hospital",
+   "category": "Medical care",
+   "lat": 21.41972,
+   "lon": 39.826384,
+   "osm": "node/5076188152"
+  },
+  {
+   "city": "Makkah",
+   "name": "al-Halwani",
+   "category": "Pharmacies",
+   "lat": 21.419666,
+   "lon": 39.8266,
+   "osm": "node/5077099025"
+  },
+  {
+   "city": "Makkah",
+   "name": "فايف قايز",
+   "category": "Food",
+   "lat": 21.419911,
+   "lon": 39.822323,
+   "osm": "node/5077384667"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.421374,
+   "lon": 39.822775,
+   "osm": "node/5077415367"
+  },
+  {
+   "city": "Makkah",
+   "name": "Lagenda Restaurant",
+   "category": "Food",
+   "lat": 21.419116,
+   "lon": 39.823349,
+   "osm": "node/5126508172"
+  },
+  {
+   "city": "Makkah",
+   "name": "Areej Al-Falah",
+   "category": "Food",
+   "lat": 21.419849,
+   "lon": 39.824293,
+   "osm": "node/5126511921"
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Shorfa Restaurant",
+   "category": "Food",
+   "lat": 21.419721,
+   "lon": 39.826448,
+   "osm": "node/5126521947"
+  },
+  {
+   "city": "Makkah",
+   "name": "Malaysian Restaurant",
+   "category": "Food",
+   "lat": 21.419319,
+   "lon": 39.82607,
+   "osm": "node/5126551776"
+  },
+  {
+   "city": "Makkah",
+   "name": "Domino's Pizza",
+   "category": "Food",
+   "lat": 21.419833,
+   "lon": 39.824226,
+   "osm": "node/5140078388"
+  },
+  {
+   "city": "Makkah",
+   "name": "Burger King - Abraj Al Bait Mall",
+   "category": "Food",
+   "lat": 21.418885,
+   "lon": 39.825814,
+   "osm": "node/5141768736"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.41909,
+   "lon": 39.823671,
+   "osm": "node/5226692457"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.424852,
+   "lon": 39.828689,
+   "osm": "node/5862054603"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.425044,
+   "lon": 39.828216,
+   "osm": "node/5862054604"
+  },
+  {
+   "city": "Makkah",
+   "name": "Men's WC - 8",
+   "category": "Toilets",
+   "lat": 21.420603,
+   "lon": 39.823704,
+   "osm": "node/5869157285"
+  },
+  {
+   "city": "Makkah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 21.428058,
+   "lon": 39.819214,
+   "osm": "node/5905128623"
+  },
+  {
+   "city": "Makkah",
+   "name": "Türk Döneri - ZemZem Tower (P3), Kat 3",
+   "category": "Food",
+   "lat": 21.418512,
+   "lon": 39.82502,
+   "osm": "node/5923008589"
+  },
+  {
+   "city": "Makkah",
+   "name": "saray nergis",
+   "category": "Food",
+   "lat": 21.41906,
+   "lon": 39.825675,
+   "osm": "node/5923013637"
+  },
+  {
+   "city": "Makkah",
+   "name": "Sbarro Pizza - 4th Floor",
+   "category": "Food",
+   "lat": 21.418808,
+   "lon": 39.826165,
+   "osm": "node/5923032437"
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Forno - Jabal Omar Hyatt Regency",
+   "category": "Food",
+   "lat": 21.420781,
+   "lon": 39.822087,
+   "osm": "node/5923040097"
+  },
+  {
+   "city": "Makkah",
+   "name": "Pharmacy Rajah",
+   "category": "Pharmacies",
+   "lat": 21.420081,
+   "lon": 39.823519,
+   "osm": "node/5923074192"
+  },
+  {
+   "city": "Makkah",
+   "name": "Taxi stand",
+   "category": "Transport",
+   "lat": 21.417756,
+   "lon": 39.822741,
+   "osm": "node/5967525896"
+  },
+  {
+   "city": "Makkah",
+   "name": "Turkish Grillhouse - 4th Floor",
+   "category": "Food",
+   "lat": 21.418734,
+   "lon": 39.825403,
+   "osm": "node/6157204666"
+  },
+  {
+   "city": "Makkah",
+   "name": "Sizzling Fish",
+   "category": "Food",
+   "lat": 21.418624,
+   "lon": 39.825425,
+   "osm": "node/6157209331"
+  },
+  {
+   "city": "Makkah",
+   "name": "Pescado - 4th Floor",
+   "category": "Food",
+   "lat": 21.41913,
+   "lon": 39.825477,
+   "osm": "node/6157211456"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.418255,
+   "lon": 39.827268,
+   "osm": "node/6179763528"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.419808,
+   "lon": 39.82626,
+   "osm": "node/6181477121"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.41828,
+   "lon": 39.82588,
+   "osm": "node/6181555823"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.419763,
+   "lon": 39.826569,
+   "osm": "node/6181783648"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.419808,
+   "lon": 39.826549,
+   "osm": "node/6181783649"
+  },
+  {
+   "city": "Makkah",
+   "name": "Dhiouf Makkah",
+   "category": "Pharmacies",
+   "lat": 21.419123,
+   "lon": 39.823978,
+   "osm": "node/6214483638"
+  },
+  {
+   "city": "Makkah",
+   "name": "United Pharmacy",
+   "category": "Pharmacies",
+   "lat": 21.420118,
+   "lon": 39.828194,
+   "osm": "node/6226079490"
+  },
+  {
+   "city": "Makkah",
+   "name": "Taxi stand",
+   "category": "Transport",
+   "lat": 21.428734,
+   "lon": 39.82913,
+   "osm": "node/6274454537"
+  },
+  {
+   "city": "Makkah",
+   "name": "زمزم",
+   "category": "Drinking water",
+   "lat": 21.428626,
+   "lon": 39.828997,
+   "osm": "node/6274474323"
+  },
+  {
+   "city": "Makkah",
+   "name": "Nahdi",
+   "category": "Pharmacies",
+   "lat": 21.41955,
+   "lon": 39.825752,
+   "osm": "node/6283475050"
+  },
+  {
+   "city": "Makkah",
+   "name": "غاية ام القرى",
+   "category": "Pharmacies",
+   "lat": 21.421089,
+   "lon": 39.822888,
+   "osm": "node/6286793555"
+  },
+  {
+   "city": "Makkah",
+   "name": "KFC",
+   "category": "Food",
+   "lat": 21.418618,
+   "lon": 39.824668,
+   "osm": "node/6286854317"
+  },
+  {
+   "city": "Makkah",
+   "name": "Hardee's",
+   "category": "Food",
+   "lat": 21.420081,
+   "lon": 39.824303,
+   "osm": "node/6286858567"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.419542,
+   "lon": 39.824148,
+   "osm": "node/6286859138"
+  },
+  {
+   "city": "Makkah",
+   "name": "Narjes Tea Lounge",
+   "category": "Food",
+   "lat": 21.419176,
+   "lon": 39.825051,
+   "osm": "node/6286923964"
+  },
+  {
+   "city": "Makkah",
+   "name": "النهدي",
+   "category": "Pharmacies",
+   "lat": 21.42022,
+   "lon": 39.823908,
+   "osm": "node/6291998465"
+  },
+  {
+   "city": "Makkah",
+   "name": "Hardee's (3rd Floor)",
+   "category": "Food",
+   "lat": 21.418984,
+   "lon": 39.825393,
+   "osm": "node/6292085197"
+  },
+  {
+   "city": "Makkah",
+   "name": "Doner Kebab DK72 - 4th Floor",
+   "category": "Food",
+   "lat": 21.41861,
+   "lon": 39.82587,
+   "osm": "node/6292142155"
+  },
+  {
+   "city": "Makkah",
+   "name": "zataar w zeit",
+   "category": "Food",
+   "lat": 21.420147,
+   "lon": 39.822195,
+   "osm": "node/6294247060"
+  },
+  {
+   "city": "Makkah",
+   "name": "Diyar Hadramount Restaurant",
+   "category": "Food",
+   "lat": 21.427836,
+   "lon": 39.829795,
+   "osm": "node/6301250584"
+  },
+  {
+   "city": "Makkah",
+   "name": "كافيتيريا الضيافة",
+   "category": "Food",
+   "lat": 21.420422,
+   "lon": 39.829766,
+   "osm": "node/6314353646"
+  },
+  {
+   "city": "Makkah",
+   "name": "Restaurant",
+   "category": "Food",
+   "lat": 21.420536,
+   "lon": 39.83041,
+   "osm": "node/6314365801"
+  },
+  {
+   "city": "Makkah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 21.420667,
+   "lon": 39.830683,
+   "osm": "node/6314370976"
+  },
+  {
+   "city": "Makkah",
+   "name": "Chicken Broast",
+   "category": "Food",
+   "lat": 21.420685,
+   "lon": 39.830906,
+   "osm": "node/6314381749"
+  },
+  {
+   "city": "Makkah",
+   "name": "Restaurant",
+   "category": "Food",
+   "lat": 21.421673,
+   "lon": 39.832741,
+   "osm": "node/6314451665"
+  },
+  {
+   "city": "Makkah",
+   "name": "Taj Restaurant",
+   "category": "Food",
+   "lat": 21.416154,
+   "lon": 39.828011,
+   "osm": "node/6314584855"
+  },
+  {
+   "city": "Makkah",
+   "name": "Pharmacy",
+   "category": "Pharmacies",
+   "lat": 21.416256,
+   "lon": 39.827998,
+   "osm": "node/6314589561"
+  },
+  {
+   "city": "Makkah",
+   "name": "Chicken Broast",
+   "category": "Food",
+   "lat": 21.416322,
+   "lon": 39.828019,
+   "osm": "node/6314597951"
+  },
+  {
+   "city": "Makkah",
+   "name": "Food outlet",
+   "category": "Food",
+   "lat": 21.416176,
+   "lon": 39.822622,
+   "osm": "node/6331595218"
+  },
+  {
+   "city": "Makkah",
+   "name": "Broast",
+   "category": "Food",
+   "lat": 21.419616,
+   "lon": 39.824284,
+   "osm": "node/6331610670"
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Nahdi Pharmacy - 1st Floor",
+   "category": "Pharmacies",
+   "lat": 21.420997,
+   "lon": 39.821869,
+   "osm": "node/6336211360"
+  },
+  {
+   "city": "Makkah",
+   "name": "KFC",
+   "category": "Food",
+   "lat": 21.420893,
+   "lon": 39.821528,
+   "osm": "node/6336211362"
+  },
+  {
+   "city": "Makkah",
+   "name": "هارديز",
+   "category": "Food",
+   "lat": 21.420939,
+   "lon": 39.821652,
+   "osm": "node/6336270454"
+  },
+  {
+   "city": "Makkah",
+   "name": "Ashoor Cafe - 4th Floor",
+   "category": "Food",
+   "lat": 21.420961,
+   "lon": 39.821761,
+   "osm": "node/6336272614"
+  },
+  {
+   "city": "Makkah",
+   "name": "Al-Halwani Restaurant",
+   "category": "Food",
+   "lat": 21.41993,
+   "lon": 39.824494,
+   "osm": "node/6336297456"
+  },
+  {
+   "city": "Makkah",
+   "name": "Seven Star Fastfood",
+   "category": "Food",
+   "lat": 21.420246,
+   "lon": 39.823493,
+   "osm": "node/6347407941"
+  },
+  {
+   "city": "Makkah",
+   "name": "Kadah Baladi Fast Food",
+   "category": "Food",
+   "lat": 21.420213,
+   "lon": 39.823467,
+   "osm": "node/6347407942"
+  },
+  {
+   "city": "Makkah",
+   "name": "Rokn Al Rasha",
+   "category": "Food",
+   "lat": 21.420173,
+   "lon": 39.823462,
+   "osm": "node/6347407943"
+  },
+  {
+   "city": "Makkah",
+   "name": "Broast",
+   "category": "Food",
+   "lat": 21.420099,
+   "lon": 39.823439,
+   "osm": "node/6347423867"
+  },
+  {
+   "city": "Makkah",
+   "name": "Food outlet",
+   "category": "Food",
+   "lat": 21.419787,
+   "lon": 39.823347,
+   "osm": "node/6347449490"
+  },
+  {
+   "city": "Makkah",
+   "name": "كافيتيريا الابراج",
+   "category": "Food",
+   "lat": 21.419671,
+   "lon": 39.823327,
+   "osm": "node/6347449491"
+  },
+  {
+   "city": "Makkah",
+   "name": "South Asian Restaurant",
+   "category": "Food",
+   "lat": 21.415609,
+   "lon": 39.8231,
+   "osm": "node/6502349971"
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Nahdi",
+   "category": "Pharmacies",
+   "lat": 21.419355,
+   "lon": 39.826736,
+   "osm": "node/6579860910"
+  },
+  {
+   "city": "Makkah",
+   "name": "مطعم زمزم",
+   "category": "Food",
+   "lat": 21.419459,
+   "lon": 39.824188,
+   "osm": "node/6587351976"
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Nahdi Pharmacy",
+   "category": "Pharmacies",
+   "lat": 21.419509,
+   "lon": 39.824221,
+   "osm": "node/6587383192"
+  },
+  {
+   "city": "Makkah",
+   "name": "Starbucks",
+   "category": "Food",
+   "lat": 21.419482,
+   "lon": 39.825898,
+   "osm": "node/6812767085"
+  },
+  {
+   "city": "Makkah",
+   "name": "Taxi stand",
+   "category": "Transport",
+   "lat": 21.421838,
+   "lon": 39.822054,
+   "osm": "node/7039368481"
+  },
+  {
+   "city": "Makkah",
+   "name": "Firdous Restaurant",
+   "category": "Food",
+   "lat": 21.419945,
+   "lon": 39.82828,
+   "osm": "node/7073910678"
+  },
+  {
+   "city": "Makkah",
+   "name": "Food Courts in 3rd Floor - Entrance Makkah Tower 6",
+   "category": "Food",
+   "lat": 21.419578,
+   "lon": 39.823415,
+   "osm": "node/7080503043"
+  },
+  {
+   "city": "Makkah",
+   "name": "Cafeteria Juha",
+   "category": "Food",
+   "lat": 21.419678,
+   "lon": 39.824319,
+   "osm": "node/7530037907"
+  },
+  {
+   "city": "Makkah",
+   "name": "Asia Restaurant",
+   "category": "Food",
+   "lat": 21.416002,
+   "lon": 39.822601,
+   "osm": "node/7530115365"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.419248,
+   "lon": 39.826809,
+   "osm": "node/8546805691"
+  },
+  {
+   "city": "Makkah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 21.419292,
+   "lon": 39.826789,
+   "osm": "node/8546853992"
+  },
+  {
+   "city": "Makkah",
+   "name": "Starbucks",
+   "category": "Food",
+   "lat": 21.421143,
+   "lon": 39.821901,
+   "osm": "node/8600527632"
+  },
+  {
+   "city": "Makkah",
+   "name": "Drinking water",
+   "category": "Drinking water",
+   "lat": 21.425182,
+   "lon": 39.82332,
+   "osm": "node/8783651591"
+  },
+  {
+   "city": "Makkah",
+   "name": "Sahtein Restaurant",
+   "category": "Food",
+   "lat": 21.420899,
+   "lon": 39.822156,
+   "osm": "node/10839490626"
+  },
+  {
+   "city": "Makkah",
+   "name": "Dunkin' Donuts",
+   "category": "Food",
+   "lat": 21.419558,
+   "lon": 39.825793,
+   "osm": "node/11005547741"
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Bait",
+   "category": "Food",
+   "lat": 21.415152,
+   "lon": 39.82791,
+   "osm": "node/11938324268"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.425163,
+   "lon": 39.821357,
+   "osm": "node/12898339022"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.425275,
+   "lon": 39.821145,
+   "osm": "node/12898339023"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.42542,
+   "lon": 39.820791,
+   "osm": "node/12898339024"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.425809,
+   "lon": 39.821669,
+   "osm": "node/12898339025"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.426073,
+   "lon": 39.821393,
+   "osm": "node/12898339026"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.425638,
+   "lon": 39.821917,
+   "osm": "node/12898339027"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.426415,
+   "lon": 39.822603,
+   "osm": "node/12898339028"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.426646,
+   "lon": 39.822476,
+   "osm": "node/12898339029"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.426942,
+   "lon": 39.822285,
+   "osm": "node/12898339030"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.427344,
+   "lon": 39.823849,
+   "osm": "node/12898339031"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.427595,
+   "lon": 39.823849,
+   "osm": "node/12898339032"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.427851,
+   "lon": 39.823828,
+   "osm": "node/12898339033"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.427693,
+   "lon": 39.824939,
+   "osm": "node/12898339034"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.427931,
+   "lon": 39.824897,
+   "osm": "node/12898339035"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.428174,
+   "lon": 39.824883,
+   "osm": "node/12898339036"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.427792,
+   "lon": 39.825852,
+   "osm": "node/12898339037"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.428207,
+   "lon": 39.82588,
+   "osm": "node/12898339038"
+  },
+  {
+   "city": "Makkah",
+   "name": "Albaik",
+   "category": "Food",
+   "lat": 21.419399,
+   "lon": 39.824826,
+   "osm": "node/13545294827"
+  },
+  {
+   "city": "Makkah",
+   "name": "Restaurant",
+   "category": "Food",
+   "lat": 21.42077,
+   "lon": 39.832102,
+   "osm": "node/14365991801"
+  },
+  {
+   "city": "Makkah",
+   "name": "Mina Transit Station",
+   "category": "Transport",
+   "lat": 21.423728,
+   "lon": 39.830473,
+   "osm": "way/136524016"
+  },
+  {
+   "city": "Makkah",
+   "name": "Shib Amir Bus Station",
+   "category": "Parking",
+   "lat": 21.429559,
+   "lon": 39.831245,
+   "osm": "way/431538342"
+  },
+  {
+   "city": "Makkah",
+   "name": "Men's Toilets - 6",
+   "category": "Toilets",
+   "lat": 21.420392,
+   "lon": 39.82316,
+   "osm": "way/444718630"
+  },
+  {
+   "city": "Makkah",
+   "name": "Women's Toilet - 7",
+   "category": "Toilets",
+   "lat": 21.419738,
+   "lon": 39.822949,
+   "osm": "way/444718631"
+  },
+  {
+   "city": "Makkah",
+   "name": "محطة الحافلات",
+   "category": "Transport",
+   "lat": 21.416115,
+   "lon": 39.827247,
+   "osm": "way/527658363"
+  },
+  {
+   "city": "Makkah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 21.417574,
+   "lon": 39.829063,
+   "osm": "way/566433897"
+  },
+  {
+   "city": "Makkah",
+   "name": "Makarem Ajyad Parking",
+   "category": "Parking",
+   "lat": 21.417462,
+   "lon": 39.828297,
+   "osm": "way/566433898"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.426531,
+   "lon": 39.825344,
+   "osm": "way/620427918"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.426567,
+   "lon": 39.82576,
+   "osm": "way/620427920"
+  },
+  {
+   "city": "Makkah",
+   "name": "Men's Toilets - 13",
+   "category": "Toilets",
+   "lat": 21.426091,
+   "lon": 39.825112,
+   "osm": "way/620427922"
+  },
+  {
+   "city": "Makkah",
+   "name": "Women's Toiltets - 14",
+   "category": "Toilets",
+   "lat": 21.426225,
+   "lon": 39.826077,
+   "osm": "way/620427924"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.425968,
+   "lon": 39.824727,
+   "osm": "way/620427925"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.426031,
+   "lon": 39.823935,
+   "osm": "way/620427927"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.425812,
+   "lon": 39.823582,
+   "osm": "way/620427929"
+  },
+  {
+   "city": "Makkah",
+   "name": "Women's Toiltets - 11",
+   "category": "Toilets",
+   "lat": 21.425105,
+   "lon": 39.823333,
+   "osm": "way/620427930"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets · T10",
+   "category": "Toilets",
+   "lat": 21.424812,
+   "lon": 39.822552,
+   "osm": "way/620427931"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets · T9",
+   "category": "Toilets",
+   "lat": 21.424483,
+   "lon": 39.822336,
+   "osm": "way/620427932"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets · T8",
+   "category": "Toilets",
+   "lat": 21.424051,
+   "lon": 39.822564,
+   "osm": "way/620427933"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.424825,
+   "lon": 39.823068,
+   "osm": "way/620427934"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.423689,
+   "lon": 39.822413,
+   "osm": "way/620428885"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.423259,
+   "lon": 39.822283,
+   "osm": "way/620428886"
+  },
+  {
+   "city": "Makkah",
+   "name": "Women's WC - 8",
+   "category": "Toilets",
+   "lat": 21.422561,
+   "lon": 39.822651,
+   "osm": "way/620428887"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.423103,
+   "lon": 39.82311,
+   "osm": "way/620428888"
+  },
+  {
+   "city": "Makkah",
+   "name": "Women's WC - 7",
+   "category": "Toilets",
+   "lat": 21.422221,
+   "lon": 39.822663,
+   "osm": "way/620428889"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.420334,
+   "lon": 39.824547,
+   "osm": "way/621288961"
+  },
+  {
+   "city": "Makkah",
+   "name": "Men's Toilets - 3",
+   "category": "Toilets",
+   "lat": 21.419976,
+   "lon": 39.826269,
+   "osm": "way/640490331"
+  },
+  {
+   "city": "Makkah",
+   "name": "Men's Toilets - 2",
+   "category": "Toilets",
+   "lat": 21.419626,
+   "lon": 39.82718,
+   "osm": "way/660226996"
+  },
+  {
+   "city": "Makkah",
+   "name": "Women's Toilets - 1",
+   "category": "Toilets",
+   "lat": 21.419313,
+   "lon": 39.827213,
+   "osm": "way/660226998"
+  },
+  {
+   "city": "Makkah",
+   "name": "Women's Toilets - 4",
+   "category": "Toilets",
+   "lat": 21.419941,
+   "lon": 39.825088,
+   "osm": "way/660234040"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.423231,
+   "lon": 39.83003,
+   "osm": "way/663592387"
+  },
+  {
+   "city": "Makkah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 21.422892,
+   "lon": 39.830315,
+   "osm": "way/663592388"
+  },
+  {
+   "city": "Makkah",
+   "name": "Red Crescent",
+   "category": "Medical care",
+   "lat": 21.42242,
+   "lon": 39.823108,
+   "osm": "way/670889758"
+  },
+  {
+   "city": "Makkah",
+   "name": "Bus station",
+   "category": "Transport",
+   "lat": 21.428199,
+   "lon": 39.831707,
+   "osm": "way/672885363"
+  },
+  {
+   "city": "Makkah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 21.418774,
+   "lon": 39.828127,
+   "osm": "way/757514081"
+  },
+  {
+   "city": "Makkah",
+   "name": "آيس كريم توتي",
+   "category": "Food",
+   "lat": 21.422142,
+   "lon": 39.821725,
+   "osm": "way/762648726"
+  },
+  {
+   "city": "Makkah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 21.417038,
+   "lon": 39.830247,
+   "osm": "way/768485952"
+  },
+  {
+   "city": "Makkah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 21.417099,
+   "lon": 39.832198,
+   "osm": "way/768572152"
+  },
+  {
+   "city": "Makkah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 21.41601,
+   "lon": 39.832124,
+   "osm": "way/768573551"
+  },
+  {
+   "city": "Makkah",
+   "name": "Bus station",
+   "category": "Transport",
+   "lat": 21.416849,
+   "lon": 39.825667,
+   "osm": "way/1383330331"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Safiah Health Centre",
+   "category": "Medical care",
+   "lat": 24.465803,
+   "lon": 39.610126,
+   "osm": "node/3808082022"
+  },
+  {
+   "city": "Madinah",
+   "name": "Hamburger",
+   "category": "Food",
+   "lat": 24.465504,
+   "lon": 39.605716,
+   "osm": "node/3915963439"
+  },
+  {
+   "city": "Madinah",
+   "name": "Albaik",
+   "category": "Food",
+   "lat": 24.463964,
+   "lon": 39.616087,
+   "osm": "node/4108764200"
+  },
+  {
+   "city": "Madinah",
+   "name": "Kudu",
+   "category": "Food",
+   "lat": 24.472174,
+   "lon": 39.611965,
+   "osm": "node/4112494770"
+  },
+  {
+   "city": "Madinah",
+   "name": "Restaurant Arabesque",
+   "category": "Food",
+   "lat": 24.472368,
+   "lon": 39.611494,
+   "osm": "node/4585966245"
+  },
+  {
+   "city": "Madinah",
+   "name": "Nahdi",
+   "category": "Pharmacies",
+   "lat": 24.472779,
+   "lon": 39.610907,
+   "osm": "node/5077515872"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Mugharbel Pharmacy",
+   "category": "Pharmacies",
+   "lat": 24.463577,
+   "lon": 39.611997,
+   "osm": "node/5086046958"
+  },
+  {
+   "city": "Madinah",
+   "name": "Bab Jebreel Health Center",
+   "category": "Medical care",
+   "lat": 24.467817,
+   "lon": 39.613434,
+   "osm": "node/5124261358"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.466104,
+   "lon": 39.613449,
+   "osm": "node/5124264203"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al-Dawaa Pharmacy",
+   "category": "Pharmacies",
+   "lat": 24.471191,
+   "lon": 39.607773,
+   "osm": "node/5124292405"
+  },
+  {
+   "city": "Madinah",
+   "name": "Boots Pharmacy",
+   "category": "Pharmacies",
+   "lat": 24.471523,
+   "lon": 39.613245,
+   "osm": "node/5124300165"
+  },
+  {
+   "city": "Madinah",
+   "name": "Domino's",
+   "category": "Food",
+   "lat": 24.47355,
+   "lon": 39.608879,
+   "osm": "node/5126356442"
+  },
+  {
+   "city": "Madinah",
+   "name": "Rumah Makan Indonesia",
+   "category": "Food",
+   "lat": 24.47279,
+   "lon": 39.60917,
+   "osm": "node/5126359928"
+  },
+  {
+   "city": "Madinah",
+   "name": "Halabi Resturant",
+   "category": "Food",
+   "lat": 24.47373,
+   "lon": 39.607678,
+   "osm": "node/5126364430"
+  },
+  {
+   "city": "Madinah",
+   "name": "Alawwal Bank",
+   "category": "ATMs",
+   "lat": 24.463988,
+   "lon": 39.611883,
+   "osm": "node/5226962105"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.471203,
+   "lon": 39.610765,
+   "osm": "node/5226965935"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.471166,
+   "lon": 39.608604,
+   "osm": "node/5226972525"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.471565,
+   "lon": 39.613508,
+   "osm": "node/5226976792"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.46499,
+   "lon": 39.602271,
+   "osm": "node/5405059321"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.465308,
+   "lon": 39.604136,
+   "osm": "node/5706584322"
+  },
+  {
+   "city": "Madinah",
+   "name": "9 A, 9 B",
+   "category": "Parking",
+   "lat": 24.470485,
+   "lon": 39.610204,
+   "osm": "node/5859223025"
+  },
+  {
+   "city": "Madinah",
+   "name": "8 A, 8 B",
+   "category": "Parking",
+   "lat": 24.470486,
+   "lon": 39.609209,
+   "osm": "node/5859223026"
+  },
+  {
+   "city": "Madinah",
+   "name": "10 A, 10 B",
+   "category": "Parking",
+   "lat": 24.470502,
+   "lon": 39.611178,
+   "osm": "node/5859223027"
+  },
+  {
+   "city": "Madinah",
+   "name": "11 A, 11 B",
+   "category": "Parking",
+   "lat": 24.470502,
+   "lon": 39.612149,
+   "osm": "node/5859223028"
+  },
+  {
+   "city": "Madinah",
+   "name": "7 A, 7 B",
+   "category": "Parking",
+   "lat": 24.469449,
+   "lon": 39.608473,
+   "osm": "node/5859223029"
+  },
+  {
+   "city": "Madinah",
+   "name": "6 A, 6 B",
+   "category": "Parking",
+   "lat": 24.468462,
+   "lon": 39.608458,
+   "osm": "node/5859223030"
+  },
+  {
+   "city": "Madinah",
+   "name": "5 A, 5 B",
+   "category": "Parking",
+   "lat": 24.467517,
+   "lon": 39.608458,
+   "osm": "node/5859229724"
+  },
+  {
+   "city": "Madinah",
+   "name": "4 A, 4 B",
+   "category": "Parking",
+   "lat": 24.466522,
+   "lon": 39.609119,
+   "osm": "node/5859229725"
+  },
+  {
+   "city": "Madinah",
+   "name": "3 A, 3 B",
+   "category": "Parking",
+   "lat": 24.466515,
+   "lon": 39.610112,
+   "osm": "node/5859229726"
+  },
+  {
+   "city": "Madinah",
+   "name": "2 A, 2 B",
+   "category": "Parking",
+   "lat": 24.466494,
+   "lon": 39.611135,
+   "osm": "node/5859229727"
+  },
+  {
+   "city": "Madinah",
+   "name": "1 A, 1 B",
+   "category": "Parking",
+   "lat": 24.466494,
+   "lon": 39.612096,
+   "osm": "node/5859229728"
+  },
+  {
+   "city": "Madinah",
+   "name": "12 B",
+   "category": "Parking",
+   "lat": 24.469938,
+   "lon": 39.613915,
+   "osm": "node/5859229729"
+  },
+  {
+   "city": "Madinah",
+   "name": "13 B",
+   "category": "Parking",
+   "lat": 24.469448,
+   "lon": 39.613917,
+   "osm": "node/5859229730"
+  },
+  {
+   "city": "Madinah",
+   "name": "Saptco Vip Express",
+   "category": "Transport",
+   "lat": 24.463643,
+   "lon": 39.610064,
+   "osm": "node/5900306332"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Aliyah Bus Station",
+   "category": "Transport",
+   "lat": 24.467565,
+   "lon": 39.603628,
+   "osm": "node/5900331631"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Azhery Bus Station",
+   "category": "Transport",
+   "lat": 24.47203,
+   "lon": 39.611294,
+   "osm": "node/5900385754"
+  },
+  {
+   "city": "Madinah",
+   "name": "Yard Restaurants",
+   "category": "Food",
+   "lat": 24.471568,
+   "lon": 39.612151,
+   "osm": "node/5949493632"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al-Eman Pharmacy",
+   "category": "Pharmacies",
+   "lat": 24.464655,
+   "lon": 39.61654,
+   "osm": "node/6030680430"
+  },
+  {
+   "city": "Madinah",
+   "name": "Bank Albilad",
+   "category": "ATMs",
+   "lat": 24.466224,
+   "lon": 39.612661,
+   "osm": "node/6181694587"
+  },
+  {
+   "city": "Madinah",
+   "name": "Bank Aljazira",
+   "category": "ATMs",
+   "lat": 24.474481,
+   "lon": 39.611849,
+   "osm": "node/6181790922"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Aliyah Bus Station",
+   "category": "Transport",
+   "lat": 24.467205,
+   "lon": 39.605912,
+   "osm": "node/6230943760"
+  },
+  {
+   "city": "Madinah",
+   "name": "Abu Khalid Restaurant",
+   "category": "Food",
+   "lat": 24.471684,
+   "lon": 39.612119,
+   "osm": "node/6231012444"
+  },
+  {
+   "city": "Madinah",
+   "name": "Alsaggaf Pharmacy",
+   "category": "Pharmacies",
+   "lat": 24.471692,
+   "lon": 39.612046,
+   "osm": "node/6231012445"
+  },
+  {
+   "city": "Madinah",
+   "name": "Starbucks",
+   "category": "Food",
+   "lat": 24.471285,
+   "lon": 39.61323,
+   "osm": "node/6231025685"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Faris Lilrose Al Bukhari",
+   "category": "Food",
+   "lat": 24.471963,
+   "lon": 39.612677,
+   "osm": "node/6231035245"
+  },
+  {
+   "city": "Madinah",
+   "name": "GraPARI Madinah",
+   "category": "Food",
+   "lat": 24.472007,
+   "lon": 39.61295,
+   "osm": "node/6231254310"
+  },
+  {
+   "city": "Madinah",
+   "name": "Pharmacy",
+   "category": "Pharmacies",
+   "lat": 24.473487,
+   "lon": 39.607708,
+   "osm": "node/6233132764"
+  },
+  {
+   "city": "Madinah",
+   "name": "Fairouz Al Hijaz",
+   "category": "Food",
+   "lat": 24.473371,
+   "lon": 39.609229,
+   "osm": "node/6234968571"
+  },
+  {
+   "city": "Madinah",
+   "name": "Kyoto",
+   "category": "Food",
+   "lat": 24.471523,
+   "lon": 39.613496,
+   "osm": "node/6236858289"
+  },
+  {
+   "city": "Madinah",
+   "name": "Abu Khalid Restaurant",
+   "category": "Food",
+   "lat": 24.473372,
+   "lon": 39.608744,
+   "osm": "node/6236882256"
+  },
+  {
+   "city": "Madinah",
+   "name": "Hardee's",
+   "category": "Food",
+   "lat": 24.471384,
+   "lon": 39.610779,
+   "osm": "node/6236968862"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Hoda Türk Restaurant",
+   "category": "Food",
+   "lat": 24.470315,
+   "lon": 39.602134,
+   "osm": "node/6237183986"
+  },
+  {
+   "city": "Madinah",
+   "name": "Nahdi",
+   "category": "Pharmacies",
+   "lat": 24.465249,
+   "lon": 39.610301,
+   "osm": "node/6245303202"
+  },
+  {
+   "city": "Madinah",
+   "name": "Lider Cafe",
+   "category": "Food",
+   "lat": 24.464847,
+   "lon": 39.610726,
+   "osm": "node/6245373583"
+  },
+  {
+   "city": "Madinah",
+   "name": "Nahdi",
+   "category": "Pharmacies",
+   "lat": 24.46458,
+   "lon": 39.612356,
+   "osm": "node/6245386166"
+  },
+  {
+   "city": "Madinah",
+   "name": "ZamZam Al Bukhari Restaurant",
+   "category": "Food",
+   "lat": 24.463486,
+   "lon": 39.615043,
+   "osm": "node/6247351806"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.463349,
+   "lon": 39.614119,
+   "osm": "node/6247581624"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.471243,
+   "lon": 39.608006,
+   "osm": "node/6249011983"
+  },
+  {
+   "city": "Madinah",
+   "name": "Pharmacy Nahdi",
+   "category": "Pharmacies",
+   "lat": 24.471125,
+   "lon": 39.610787,
+   "osm": "node/6249230568"
+  },
+  {
+   "city": "Madinah",
+   "name": "Nahdi",
+   "category": "Pharmacies",
+   "lat": 24.465373,
+   "lon": 39.606744,
+   "osm": "node/6251571481"
+  },
+  {
+   "city": "Madinah",
+   "name": "Shazah Bus Station",
+   "category": "Transport",
+   "lat": 24.465576,
+   "lon": 39.61332,
+   "osm": "node/6279643282"
+  },
+  {
+   "city": "Madinah",
+   "name": "203",
+   "category": "Toilets",
+   "lat": 24.46684,
+   "lon": 39.611634,
+   "osm": "node/6281913091"
+  },
+  {
+   "city": "Madinah",
+   "name": "Pharmacy Nahdi",
+   "category": "Pharmacies",
+   "lat": 24.471134,
+   "lon": 39.610016,
+   "osm": "node/6340718555"
+  },
+  {
+   "city": "Madinah",
+   "name": "Starbucks",
+   "category": "Food",
+   "lat": 24.464384,
+   "lon": 39.610764,
+   "osm": "node/7266267085"
+  },
+  {
+   "city": "Madinah",
+   "name": "Restaurant",
+   "category": "Food",
+   "lat": 24.466413,
+   "lon": 39.605955,
+   "osm": "node/7395922603"
+  },
+  {
+   "city": "Madinah",
+   "name": "KFC",
+   "category": "Food",
+   "lat": 24.46579,
+   "lon": 39.606385,
+   "osm": "node/7395968360"
+  },
+  {
+   "city": "Madinah",
+   "name": "Hardee's",
+   "category": "Food",
+   "lat": 24.46573,
+   "lon": 39.606353,
+   "osm": "node/7395985294"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.461992,
+   "lon": 39.604136,
+   "osm": "node/7931460716"
+  },
+  {
+   "city": "Madinah",
+   "name": "Toilets",
+   "category": "Toilets",
+   "lat": 24.468112,
+   "lon": 39.607886,
+   "osm": "node/10581825705"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Sanabel Turkish Restaurant",
+   "category": "Food",
+   "lat": 24.472751,
+   "lon": 39.612218,
+   "osm": "node/10700110086"
+  },
+  {
+   "city": "Madinah",
+   "name": "Domino's",
+   "category": "Food",
+   "lat": 24.462532,
+   "lon": 39.606985,
+   "osm": "node/10700201285"
+  },
+  {
+   "city": "Madinah",
+   "name": "صيدلية بدور",
+   "category": "Pharmacies",
+   "lat": 24.470259,
+   "lon": 39.604599,
+   "osm": "node/10754838710"
+  },
+  {
+   "city": "Madinah",
+   "name": "صيدلية الندى",
+   "category": "Pharmacies",
+   "lat": 24.468154,
+   "lon": 39.604433,
+   "osm": "node/10754839498"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.46962,
+   "lon": 39.604642,
+   "osm": "node/11752588503"
+  },
+  {
+   "city": "Madinah",
+   "name": "Javanese Restaurant",
+   "category": "Food",
+   "lat": 24.473411,
+   "lon": 39.613225,
+   "osm": "node/12597203582"
+  },
+  {
+   "city": "Madinah",
+   "name": "Sonargaon Restaurant",
+   "category": "Food",
+   "lat": 24.473828,
+   "lon": 39.6095,
+   "osm": "node/12770998901"
+  },
+  {
+   "city": "Madinah",
+   "name": "حافلات المدينة",
+   "category": "Transport",
+   "lat": 24.465956,
+   "lon": 39.60258,
+   "osm": "node/12847369501"
+  },
+  {
+   "city": "Madinah",
+   "name": "ATM",
+   "category": "ATMs",
+   "lat": 24.464933,
+   "lon": 39.604133,
+   "osm": "node/13831458801"
+  },
+  {
+   "city": "Madinah",
+   "name": "Nour Al Majd Fast Food",
+   "category": "Food",
+   "lat": 24.467036,
+   "lon": 39.605137,
+   "osm": "node/14164210782"
+  },
+  {
+   "city": "Madinah",
+   "name": "Karak Express Madina",
+   "category": "Food",
+   "lat": 24.472706,
+   "lon": 39.609381,
+   "osm": "node/14340164502"
+  },
+  {
+   "city": "Madinah",
+   "name": "Madina Food Street",
+   "category": "Food",
+   "lat": 24.473157,
+   "lon": 39.610998,
+   "osm": "node/14366408301"
+  },
+  {
+   "city": "Madinah",
+   "name": "Souq Al Mughayselah",
+   "category": "Food",
+   "lat": 24.464663,
+   "lon": 39.609645,
+   "osm": "node/14366422201"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.46518,
+   "lon": 39.613392,
+   "osm": "way/352059302"
+  },
+  {
+   "city": "Madinah",
+   "name": "211",
+   "category": "Toilets",
+   "lat": 24.467221,
+   "lon": 39.608661,
+   "osm": "way/444251728"
+  },
+  {
+   "city": "Madinah",
+   "name": "209",
+   "category": "Toilets",
+   "lat": 24.466851,
+   "lon": 39.608665,
+   "osm": "way/444251729"
+  },
+  {
+   "city": "Madinah",
+   "name": "207",
+   "category": "Toilets",
+   "lat": 24.466856,
+   "lon": 39.609643,
+   "osm": "way/444251730"
+  },
+  {
+   "city": "Madinah",
+   "name": "205",
+   "category": "Toilets",
+   "lat": 24.466855,
+   "lon": 39.610634,
+   "osm": "way/444251731"
+  },
+  {
+   "city": "Madinah",
+   "name": "201",
+   "category": "Toilets",
+   "lat": 24.466843,
+   "lon": 39.612614,
+   "osm": "way/444251732"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.46258,
+   "lon": 39.613485,
+   "osm": "way/460607521"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.462374,
+   "lon": 39.610873,
+   "osm": "way/460607522"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al-Haram Underground Parking",
+   "category": "Parking",
+   "lat": 24.468852,
+   "lon": 39.610612,
+   "osm": "way/566393312"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.469045,
+   "lon": 39.613879,
+   "osm": "way/566413734"
+  },
+  {
+   "city": "Madinah",
+   "name": "213",
+   "category": "Toilets",
+   "lat": 24.468093,
+   "lon": 39.608673,
+   "osm": "way/620119818"
+  },
+  {
+   "city": "Madinah",
+   "name": "215",
+   "category": "Toilets",
+   "lat": 24.469041,
+   "lon": 39.608687,
+   "osm": "way/620119819"
+  },
+  {
+   "city": "Madinah",
+   "name": "217",
+   "category": "Toilets",
+   "lat": 24.469926,
+   "lon": 39.608661,
+   "osm": "way/620119820"
+  },
+  {
+   "city": "Madinah",
+   "name": "222",
+   "category": "Toilets",
+   "lat": 24.470823,
+   "lon": 39.608662,
+   "osm": "way/620119821"
+  },
+  {
+   "city": "Madinah",
+   "name": "224",
+   "category": "Toilets",
+   "lat": 24.470825,
+   "lon": 39.609707,
+   "osm": "way/620119822"
+  },
+  {
+   "city": "Madinah",
+   "name": "225",
+   "category": "Toilets",
+   "lat": 24.470345,
+   "lon": 39.610796,
+   "osm": "way/620119823"
+  },
+  {
+   "city": "Madinah",
+   "name": "227",
+   "category": "Toilets",
+   "lat": 24.470349,
+   "lon": 39.61155,
+   "osm": "way/620119824"
+  },
+  {
+   "city": "Madinah",
+   "name": "229",
+   "category": "Toilets",
+   "lat": 24.470351,
+   "lon": 39.612675,
+   "osm": "way/620120953"
+  },
+  {
+   "city": "Madinah",
+   "name": "231",
+   "category": "Toilets",
+   "lat": 24.470348,
+   "lon": 39.613629,
+   "osm": "way/620120954"
+  },
+  {
+   "city": "Madinah",
+   "name": "233",
+   "category": "Toilets",
+   "lat": 24.469241,
+   "lon": 39.613602,
+   "osm": "way/620120955"
+  },
+  {
+   "city": "Madinah",
+   "name": "235",
+   "category": "Toilets",
+   "lat": 24.46855,
+   "lon": 39.61362,
+   "osm": "way/620120956"
+  },
+  {
+   "city": "Madinah",
+   "name": "232",
+   "category": "Toilets",
+   "lat": 24.470344,
+   "lon": 39.614175,
+   "osm": "way/620120957"
+  },
+  {
+   "city": "Madinah",
+   "name": "234",
+   "category": "Toilets",
+   "lat": 24.469252,
+   "lon": 39.614201,
+   "osm": "way/620120958"
+  },
+  {
+   "city": "Madinah",
+   "name": "236",
+   "category": "Toilets",
+   "lat": 24.468546,
+   "lon": 39.614204,
+   "osm": "way/620120959"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.461262,
+   "lon": 39.612583,
+   "osm": "way/630006128"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.473318,
+   "lon": 39.617063,
+   "osm": "way/630750683"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.473279,
+   "lon": 39.607969,
+   "osm": "way/665871280"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.471949,
+   "lon": 39.608161,
+   "osm": "way/666425521"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.464465,
+   "lon": 39.610121,
+   "osm": "way/667203235"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.4646,
+   "lon": 39.602008,
+   "osm": "way/667924913"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.461517,
+   "lon": 39.610367,
+   "osm": "way/669798045"
+  },
+  {
+   "city": "Madinah",
+   "name": "206",
+   "category": "Toilets",
+   "lat": 24.46623,
+   "lon": 39.61063,
+   "osm": "way/670567948"
+  },
+  {
+   "city": "Madinah",
+   "name": "219",
+   "category": "Toilets",
+   "lat": 24.47034,
+   "lon": 39.608031,
+   "osm": "way/670571865"
+  },
+  {
+   "city": "Madinah",
+   "name": "208",
+   "category": "Toilets",
+   "lat": 24.466223,
+   "lon": 39.609664,
+   "osm": "way/670572867"
+  },
+  {
+   "city": "Madinah",
+   "name": "210",
+   "category": "Toilets",
+   "lat": 24.466226,
+   "lon": 39.608668,
+   "osm": "way/670573919"
+  },
+  {
+   "city": "Madinah",
+   "name": "212",
+   "category": "Toilets",
+   "lat": 24.467207,
+   "lon": 39.607982,
+   "osm": "way/670658803"
+  },
+  {
+   "city": "Madinah",
+   "name": "214",
+   "category": "Toilets",
+   "lat": 24.468107,
+   "lon": 39.608004,
+   "osm": "way/670658804"
+  },
+  {
+   "city": "Madinah",
+   "name": "216",
+   "category": "Toilets",
+   "lat": 24.469016,
+   "lon": 39.60802,
+   "osm": "way/670658805"
+  },
+  {
+   "city": "Madinah",
+   "name": "218",
+   "category": "Toilets",
+   "lat": 24.469915,
+   "lon": 39.608017,
+   "osm": "way/670658806"
+  },
+  {
+   "city": "Madinah",
+   "name": "204",
+   "category": "Toilets",
+   "lat": 24.466223,
+   "lon": 39.611642,
+   "osm": "way/670817334"
+  },
+  {
+   "city": "Madinah",
+   "name": "202",
+   "category": "Toilets",
+   "lat": 24.466215,
+   "lon": 39.612629,
+   "osm": "way/670818643"
+  },
+  {
+   "city": "Madinah",
+   "name": "223",
+   "category": "Toilets",
+   "lat": 24.470332,
+   "lon": 39.609718,
+   "osm": "way/670819965"
+  },
+  {
+   "city": "Madinah",
+   "name": "221",
+   "category": "Toilets",
+   "lat": 24.470333,
+   "lon": 39.608656,
+   "osm": "way/670821333"
+  },
+  {
+   "city": "Madinah",
+   "name": "226",
+   "category": "Toilets",
+   "lat": 24.470815,
+   "lon": 39.610794,
+   "osm": "way/670821533"
+  },
+  {
+   "city": "Madinah",
+   "name": "228",
+   "category": "Toilets",
+   "lat": 24.470813,
+   "lon": 39.611567,
+   "osm": "way/670821534"
+  },
+  {
+   "city": "Madinah",
+   "name": "230",
+   "category": "Toilets",
+   "lat": 24.470798,
+   "lon": 39.612686,
+   "osm": "way/670821799"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.461921,
+   "lon": 39.609858,
+   "osm": "way/678917423"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.470011,
+   "lon": 39.602172,
+   "osm": "way/700736146"
+  },
+  {
+   "city": "Madinah",
+   "name": "Bab Al Majeedi Healthcare Centre",
+   "category": "Medical care",
+   "lat": 24.474448,
+   "lon": 39.612079,
+   "osm": "way/775627101"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.461608,
+   "lon": 39.60361,
+   "osm": "way/850141559"
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Haram Hospital",
+   "category": "Medical care",
+   "lat": 24.473847,
+   "lon": 39.604018,
+   "osm": "way/1122881706"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.467924,
+   "lon": 39.605379,
+   "osm": "way/1232033139"
+  },
+  {
+   "city": "Madinah",
+   "name": "220",
+   "category": "Toilets",
+   "lat": 24.47083,
+   "lon": 39.608009,
+   "osm": "way/1362529258"
+  },
+  {
+   "city": "Madinah",
+   "name": "Parking",
+   "category": "Parking",
+   "lat": 24.461864,
+   "lon": 39.605197,
+   "osm": "way/1591473898"
+  }
+ ]
+}

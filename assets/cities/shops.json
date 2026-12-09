@@ -1,0 +1,917 @@
+{
+ "attribution": "© OpenStreetMap contributors",
+ "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "source": "https://www.openstreetmap.org/copyright",
+ "retrieved": "2026-12-10",
+ "places": [
+  {
+   "city": "Makkah",
+   "name": "abdullah mohammed",
+   "category": "Phones & accessories",
+   "lat": 21.42043,
+   "lon": 39.831834,
+   "osm": "node/4397397893",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Abraj Hypermarket",
+   "category": "Groceries",
+   "lat": 21.418484,
+   "lon": 39.825745,
+   "osm": "node/4510168189",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Banafa for Oud",
+   "category": "Perfume & oud",
+   "lat": 21.419694,
+   "lon": 39.823696,
+   "osm": "node/4856178036",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Abdul Samad Al Qurashi",
+   "category": "Perfume & oud",
+   "lat": 21.41857,
+   "lon": 39.8256,
+   "osm": "node/5126534272",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "متجر ساعات الفجر مكة",
+   "category": "Watches",
+   "lat": 21.42063,
+   "lon": 39.821512,
+   "osm": "node/5382354726",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Bin Dawood",
+   "category": "Groceries",
+   "lat": 21.419726,
+   "lon": 39.824341,
+   "osm": "node/5434300190",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "مول ميرا",
+   "category": "Shopping centres",
+   "lat": 21.420543,
+   "lon": 39.830381,
+   "osm": "node/6037148370",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Faisal Islamic Recording",
+   "category": "Books",
+   "lat": 21.421427,
+   "lon": 39.821816,
+   "osm": "node/6183453925",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Gold Jewellery",
+   "category": "Jewellery",
+   "lat": 21.415365,
+   "lon": 39.822534,
+   "osm": "node/6214200174",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Harisi",
+   "category": "Watches",
+   "lat": 21.420715,
+   "lon": 39.830969,
+   "osm": "node/6214792186",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Mobily",
+   "category": "Phones & accessories",
+   "lat": 21.42116,
+   "lon": 39.822861,
+   "osm": "node/6283450085",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "العربية للعود",
+   "category": "Perfume & oud",
+   "lat": 21.420956,
+   "lon": 39.822936,
+   "osm": "node/6286797543",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Abdul Samad Al Quraishi",
+   "category": "Perfume & oud",
+   "lat": 21.421249,
+   "lon": 39.822828,
+   "osm": "node/6286811155",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Zain",
+   "category": "Phones & accessories",
+   "lat": 21.421302,
+   "lon": 39.822799,
+   "osm": "node/6286816158",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Ghazali",
+   "category": "Watches",
+   "lat": 21.420268,
+   "lon": 39.823806,
+   "osm": "node/6286853406",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "STC",
+   "category": "Phones & accessories",
+   "lat": 21.420891,
+   "lon": 39.822957,
+   "osm": "node/6286882667",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "العربية للعود",
+   "category": "Perfume & oud",
+   "lat": 21.419417,
+   "lon": 39.825371,
+   "osm": "node/6292100455",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Shaikh Al Oud",
+   "category": "Perfume & oud",
+   "lat": 21.42073,
+   "lon": 39.831036,
+   "osm": "node/6314383661",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "سوق الخليل",
+   "category": "Shopping centres",
+   "lat": 21.421218,
+   "lon": 39.821855,
+   "osm": "node/6317043467",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Bin Dawood - Jabal Omar - 1st Floor",
+   "category": "Groceries",
+   "lat": 21.421086,
+   "lon": 39.821829,
+   "osm": "node/6317067034",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Kanz Alharamen for Gold Jewelery",
+   "category": "Jewellery",
+   "lat": 21.419567,
+   "lon": 39.824251,
+   "osm": "node/6331610671",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Abdul Samad Al Qurashi - 2nd Floor",
+   "category": "Perfume & oud",
+   "lat": 21.421038,
+   "lon": 39.821725,
+   "osm": "node/6336211363",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Anas Malik Book Shop",
+   "category": "Books",
+   "lat": 21.419853,
+   "lon": 39.823366,
+   "osm": "node/6347449489",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Um Hatem Est.",
+   "category": "Clothing",
+   "lat": 21.41609,
+   "lon": 39.822665,
+   "osm": "node/6348086411",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Maktabat Nashwan",
+   "category": "Books",
+   "lat": 21.415275,
+   "lon": 39.822505,
+   "osm": "node/6348107983",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Abdul Samad Al Quraishi",
+   "category": "Perfume & oud",
+   "lat": 21.420643,
+   "lon": 39.822092,
+   "osm": "node/6463227070",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Baqala Al Manar",
+   "category": "Groceries",
+   "lat": 21.415234,
+   "lon": 39.822457,
+   "osm": "node/6474034842",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Ahmed Saeed Naji",
+   "category": "Jewellery",
+   "lat": 21.419885,
+   "lon": 39.826525,
+   "osm": "node/6579600315",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Dawah Corner Bookstore - Ground Floor/Hilton Tower",
+   "category": "Books",
+   "lat": 21.419664,
+   "lon": 39.823626,
+   "osm": "node/6655078607",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Al Mansour",
+   "category": "Clothing",
+   "lat": 21.415754,
+   "lon": 39.822605,
+   "osm": "node/7530117646",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Adwa Dubai",
+   "category": "Jewellery",
+   "lat": 21.415669,
+   "lon": 39.822586,
+   "osm": "node/7530117935",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Knooz Ajiad - Mini SuperMarket",
+   "category": "Groceries",
+   "lat": 21.420543,
+   "lon": 39.83004,
+   "osm": "node/7973156686",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "Lulu Hypermarket - Jabal Omar",
+   "category": "Groceries",
+   "lat": 21.419756,
+   "lon": 39.822452,
+   "osm": "node/14379540901",
+   "shopping": true
+  },
+  {
+   "city": "Makkah",
+   "name": "International Gift Shop",
+   "category": "Gifts",
+   "lat": 21.420575,
+   "lon": 39.830482,
+   "osm": "way/854907617",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Surrati Perfumes",
+   "category": "Perfume & oud",
+   "lat": 24.471807,
+   "lon": 39.611508,
+   "osm": "node/4585805745",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Bin Dawood Supermarket",
+   "category": "Groceries",
+   "lat": 24.471294,
+   "lon": 39.609646,
+   "osm": "node/5077513027",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Bindawood - Anwar al Madinah",
+   "category": "Groceries",
+   "lat": 24.471354,
+   "lon": 39.60763,
+   "osm": "node/5085986758",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Oud Elite",
+   "category": "Perfume & oud",
+   "lat": 24.471099,
+   "lon": 39.610199,
+   "osm": "node/5124294990",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Abdul Samad Al Qurashi",
+   "category": "Perfume & oud",
+   "lat": 24.471128,
+   "lon": 39.612127,
+   "osm": "node/5124298071",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "al-Rabia Perfumes",
+   "category": "Perfume & oud",
+   "lat": 24.464211,
+   "lon": 39.61571,
+   "osm": "node/5924219476",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "H&M",
+   "category": "Clothing",
+   "lat": 24.471359,
+   "lon": 39.613248,
+   "osm": "node/6231021639",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Pearl City of Silver and Gems",
+   "category": "Jewellery",
+   "lat": 24.471957,
+   "lon": 39.612997,
+   "osm": "node/6231028760",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Super Market",
+   "category": "Groceries",
+   "lat": 24.471992,
+   "lon": 39.612756,
+   "osm": "node/6231032275",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Anwar Al Medinah",
+   "category": "Jewellery",
+   "lat": 24.471959,
+   "lon": 39.612523,
+   "osm": "node/6231039830",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Amwaj",
+   "category": "Watches",
+   "lat": 24.472023,
+   "lon": 39.612326,
+   "osm": "node/6231039835",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Dar Al Zaman Bookshop",
+   "category": "Books",
+   "lat": 24.471391,
+   "lon": 39.612896,
+   "osm": "node/6231061449",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Namia Centre",
+   "category": "Shopping centres",
+   "lat": 24.471953,
+   "lon": 39.612767,
+   "osm": "node/6231256538",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Abdul Samad Al Qurashi",
+   "category": "Perfume & oud",
+   "lat": 24.473015,
+   "lon": 39.610931,
+   "osm": "node/6231266685",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Ansar",
+   "category": "Jewellery",
+   "lat": 24.471118,
+   "lon": 39.610134,
+   "osm": "node/6232663575",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Mobily",
+   "category": "Phones & accessories",
+   "lat": 24.471452,
+   "lon": 39.609745,
+   "osm": "node/6232669085",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Supermarket Mahodeah",
+   "category": "Groceries",
+   "lat": 24.471552,
+   "lon": 39.609742,
+   "osm": "node/6232670500",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Arabian Oud",
+   "category": "Perfume & oud",
+   "lat": 24.47149,
+   "lon": 39.609082,
+   "osm": "node/6232687608",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Baqal Al Andalus",
+   "category": "Groceries",
+   "lat": 24.473092,
+   "lon": 39.60771,
+   "osm": "node/6233137601",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Arabian Oud",
+   "category": "Perfume & oud",
+   "lat": 24.471401,
+   "lon": 39.612555,
+   "osm": "node/6236202648",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al-Ghazali",
+   "category": "Watches",
+   "lat": 24.473049,
+   "lon": 39.612546,
+   "osm": "node/6236341969",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Oud Elite",
+   "category": "Perfume & oud",
+   "lat": 24.471141,
+   "lon": 39.611575,
+   "osm": "node/6236398173",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Oud Elite",
+   "category": "Perfume & oud",
+   "lat": 24.465266,
+   "lon": 39.609021,
+   "osm": "node/6242831825",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Arabian Oud",
+   "category": "Perfume & oud",
+   "lat": 24.465266,
+   "lon": 39.608853,
+   "osm": "node/6245276112",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Baqal Al Sharq",
+   "category": "Groceries",
+   "lat": 24.464889,
+   "lon": 39.608605,
+   "osm": "node/6245317181",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Mobily",
+   "category": "Phones & accessories",
+   "lat": 24.465254,
+   "lon": 39.613955,
+   "osm": "node/6247186453",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Waud Jewelery",
+   "category": "Jewellery",
+   "lat": 24.465269,
+   "lon": 39.614137,
+   "osm": "node/6247192862",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Baqal",
+   "category": "Groceries",
+   "lat": 24.465294,
+   "lon": 39.614969,
+   "osm": "node/6247204244",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Durat Al Awali",
+   "category": "Jewellery",
+   "lat": 24.465293,
+   "lon": 39.615115,
+   "osm": "node/6247205971",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Baqal Al Khair",
+   "category": "Groceries",
+   "lat": 24.465031,
+   "lon": 39.61571,
+   "osm": "node/6247332172",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Misk lil Hadaya",
+   "category": "Perfume & oud",
+   "lat": 24.464541,
+   "lon": 39.615011,
+   "osm": "node/6247481757",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Oud Elite",
+   "category": "Perfume & oud",
+   "lat": 24.471481,
+   "lon": 39.607486,
+   "osm": "node/6249011982",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Arabian Oud",
+   "category": "Perfume & oud",
+   "lat": 24.47116,
+   "lon": 39.607948,
+   "osm": "node/6249011984",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Oud Elite",
+   "category": "Perfume & oud",
+   "lat": 24.471296,
+   "lon": 39.608179,
+   "osm": "node/6249041440",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Abdullatif for Gold",
+   "category": "Jewellery",
+   "lat": 24.471191,
+   "lon": 39.60817,
+   "osm": "node/6249053463",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Samaha for Spices",
+   "category": "Groceries",
+   "lat": 24.471532,
+   "lon": 39.60859,
+   "osm": "node/6249188499",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Silver Jewelry",
+   "category": "Jewellery",
+   "lat": 24.471171,
+   "lon": 39.609022,
+   "osm": "node/6249200536",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Reef Perfumes",
+   "category": "Perfume & oud",
+   "lat": 24.471218,
+   "lon": 39.60933,
+   "osm": "node/6249209248",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Arabien Oud",
+   "category": "Perfume & oud",
+   "lat": 24.471123,
+   "lon": 39.609497,
+   "osm": "node/6249212775",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Jazeera Jewellry",
+   "category": "Jewellery",
+   "lat": 24.465954,
+   "lon": 39.605974,
+   "osm": "node/6251599184",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Sama Al Salam for Gold and Jewellry",
+   "category": "Jewellery",
+   "lat": 24.4659,
+   "lon": 39.605955,
+   "osm": "node/6251616883",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Intesar for Islamic Recordings",
+   "category": "Books",
+   "lat": 24.466047,
+   "lon": 39.605972,
+   "osm": "node/6251621448",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Thuraya for Gold and Juwellry",
+   "category": "Jewellery",
+   "lat": 24.465758,
+   "lon": 39.605962,
+   "osm": "node/6251646870",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Zain Saudi Arabia",
+   "category": "Phones & accessories",
+   "lat": 24.464952,
+   "lon": 39.613681,
+   "osm": "node/6275271625",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "بقالة درر المدينة",
+   "category": "Groceries",
+   "lat": 24.472374,
+   "lon": 39.610698,
+   "osm": "node/6388417658",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Casio",
+   "category": "Watches",
+   "lat": 24.472775,
+   "lon": 39.610689,
+   "osm": "node/6388427021",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Abdul Samad Al Quraishi",
+   "category": "Perfume & oud",
+   "lat": 24.472256,
+   "lon": 39.61134,
+   "osm": "node/6474065098",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Durat al Rawaye for Gifts",
+   "category": "Gifts",
+   "lat": 24.473125,
+   "lon": 39.612056,
+   "osm": "node/7300658231",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Ahmad Haleel Al Zibyani for Gifts",
+   "category": "Gifts",
+   "lat": 24.473174,
+   "lon": 39.609837,
+   "osm": "node/7300683731",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Madinah for Gifts",
+   "category": "Gifts",
+   "lat": 24.473053,
+   "lon": 39.609266,
+   "osm": "node/7300712143",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Lovely for Gifts",
+   "category": "Gifts",
+   "lat": 24.466442,
+   "lon": 39.605908,
+   "osm": "node/7395922604",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Ahmed Al Maghribi",
+   "category": "Perfume & oud",
+   "lat": 24.471909,
+   "lon": 39.609776,
+   "osm": "node/10199088782",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Ahmed Al Maghribi",
+   "category": "Perfume & oud",
+   "lat": 24.471125,
+   "lon": 39.611997,
+   "osm": "node/10199088800",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Ahmed Al Maghribi",
+   "category": "Perfume & oud",
+   "lat": 24.471757,
+   "lon": 39.613365,
+   "osm": "node/12187840670",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Ahmed Al Maghribi",
+   "category": "Perfume & oud",
+   "lat": 24.465107,
+   "lon": 39.606885,
+   "osm": "node/12187840671",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Mobily",
+   "category": "Phones & accessories",
+   "lat": 24.472308,
+   "lon": 39.611739,
+   "osm": "node/13961778101",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Toko Salahuddin",
+   "category": "Gifts",
+   "lat": 24.472385,
+   "lon": 39.613471,
+   "osm": "node/14340082501",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Afaf Abayas",
+   "category": "Clothing",
+   "lat": 24.473054,
+   "lon": 39.612743,
+   "osm": "node/14366386201",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Ajwa Al Arab",
+   "category": "Gifts",
+   "lat": 24.473057,
+   "lon": 39.612833,
+   "osm": "node/14366386301",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Toko Mostafish Madina",
+   "category": "Clothing",
+   "lat": 24.472215,
+   "lon": 39.612624,
+   "osm": "node/14366408302",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Toko Nawar Almadina",
+   "category": "Gifts",
+   "lat": 24.472016,
+   "lon": 39.612884,
+   "osm": "node/14379527301",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Lulu Hypermarket",
+   "category": "Groceries",
+   "lat": 24.464671,
+   "lon": 39.606598,
+   "osm": "node/14379531401",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Taibah Gifts هدايا طيبة",
+   "category": "Gifts",
+   "lat": 24.464064,
+   "lon": 39.610998,
+   "osm": "node/14391473701",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Al Jazeera Complex",
+   "category": "Shopping centres",
+   "lat": 24.464051,
+   "lon": 39.615493,
+   "osm": "way/347233390",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Centre Point",
+   "category": "Shopping centres",
+   "lat": 24.463869,
+   "lon": 39.612014,
+   "osm": "way/522127205",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Shopping Center - New Bilal Market",
+   "category": "Shopping centres",
+   "lat": 24.461863,
+   "lon": 39.611699,
+   "osm": "way/660268744",
+   "shopping": true
+  },
+  {
+   "city": "Madinah",
+   "name": "Madina Made Gift Shop",
+   "category": "Gifts",
+   "lat": 24.470875,
+   "lon": 39.611395,
+   "osm": "way/670088233",
+   "shopping": true
+  }
+ ]
+}

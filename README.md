@@ -1,0 +1,45 @@
+# Umrah Companion
+
+Umrah Companion is a Flutter app for planning a pilgrimage to Makkah and Madinah. The guide, duas, trip itinerary, prayer journal and place directory work offline. Plans and checklists are saved on the device.
+
+## What you can do
+
+- Plan either city first, choose how long to stay and build a day around worship, visits, shopping and rest.
+- Attach a shopping checklist to a stop, find nearby amenities and open walking directions on the in-app map. Online tiles and walking directions need a network connection. Route requests send the start and destination coordinates to the routing service.
+- Follow the Umrah rites, browse optional amaal with references, and record prayers on a calendar.
+- Try the manual Tawaf counter, experimental GPS circuit detection and Dhul Hulayfah road reminders.
+
+## Run locally
+
+The app has been built with Flutter 3.47.4 and Dart 3.13.3. For Android, install the Android SDK and JDK 17. For iOS, use macOS with Xcode. Run these commands from the repository root with a simulator or device connected.
+
+```sh
+flutter pub get
+flutter run
+```
+
+For a physical iPhone, select your own team in Xcode or put `DEVELOPMENT_TEAM = YOUR_TEAM_ID` in `ios/Flutter/LocalSigning.xcconfig`. Choose an available bundle identifier for your own signed distribution. The Android release configuration currently uses a development signing key for local testing.
+
+## Test a locked-pocket session outdoors
+
+1. Open Tawaf → Start an outdoor practice. Allow precise location and notifications. Wait for a GPS fix.
+2. Stand at the center of an open area and mark the loop center.
+3. Walk at least 40 metres away. Pick a visible landmark and mark the start line there.
+4. Lock the screen and walk a counterclockwise circuit around the center, passing the landmark. Keep a separate count. Continue a few metres past the landmark to allow a fix on its far side.
+5. Compare the counter and timestamps to your independent record. Use Copy test log before starting another session.
+
+At the Kaaba, select Start at the Kaaba and mark the start line when aligned with the Black Stone. Automatic counts are experimental. Detection uses the signed change in position around a center and rejects poor GPS fixes. It does not use phone orientation or infer indoor laps from steps. Marking the line is deliberate. A long loss of good positioning pauses inference until the user verifies the count and marks the start line again. Only the session count, event log, and marked practice center are kept locally. There is no background tracking outside a started session.
+
+## Meeqat
+
+The first road mode is for travellers specifically stopping at the Dhul Hulayfah mosque on the Madinah route. It issues a preparation notice at start and one-shot proximity notices at 12 km and 3 km of the mosque. These are straight-line distances to a landmark, not reviewed crossing estimates. Flights and other routes have guide content only. Test on an actual journey before relying on delivery. The notification permission, location settings, OS, and device power management affect delivery.
+
+## Verification
+
+Run `flutter analyze`, `flutter test` and, after the first Flutter Android build, run `./gradlew :app:testDebugUnitTest -Ptarget-platform=android-arm64` from the `android` directory. Native tests cover full loops, oscillation near the start, clockwise movement, unreliable positions, and signal loss.
+
+The guide is a draft for religious review. Core references include the Saudi Ministry of Hajj and Umrah Ihram guide, the Nusuk Umrah Journey, Sahih Muslim 713a and 1218a, Sahih al-Bukhari 1549 and 1613, Sunan Abi Dawud 1892, and Qur’an 2:158 and 2:201.
+
+## License and credits
+
+The original app code is available under the MIT License. The city directories and street maps use OpenStreetMap data. The bundled font files retain their SIL Open Font Licenses. See the notices for asset-specific terms and credits. [MIT License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
