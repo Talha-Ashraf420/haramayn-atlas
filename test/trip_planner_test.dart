@@ -82,7 +82,8 @@ void main() {
         );
       }
       final target = match.last;
-      await t.ensureVisible(target);
+      await Scrollable.ensureVisible(t.element(target), alignment: 0.5);
+      await t.pumpAndSettle();
       await t.tap(target);
       await t.pumpAndSettle();
     }

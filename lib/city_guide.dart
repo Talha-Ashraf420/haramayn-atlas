@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 
 import 'typography.dart';
+import 'pilgrim_tools.dart';
 
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
@@ -183,6 +184,15 @@ class RawdahGuide extends StatelessWidget {
           style: const TextStyle(fontSize: 16, height: 1.55),
         ),
         const SizedBox(height: 16),
+        const PreparationList(
+          storageKey: 'rawdahPrep',
+          title: 'Visit checklist',
+          tasks: [
+            'Find my booking in Nusuk',
+            'Check my entry time and meeting point',
+            'Keep my permit available',
+          ],
+        ),
         for (final (title, body) in steps.skip(1)) ...[
           ExpansionTile(
             tilePadding: EdgeInsets.zero,
@@ -254,6 +264,7 @@ class _CityGuideState extends State<CityGuide> {
   late bool amenities = !widget.showZiyarah;
   bool locating = false;
   int limit = 12;
+  int? radius;
   Point? fix;
   String? locationMessage;
   late Future<List<CityPlace>> places = loadCityPlaces();
@@ -318,6 +329,7 @@ class _CityGuideState extends State<CityGuide> {
           double distance(CityPlace p) => p.point == null
               ? double.infinity
               : distanceMetres(reference, p.point!);
+          if (radius != null) entries.removeWhere((p) => distance(p) > radius!);
           entries.sort((a, b) => distance(a).compareTo(distance(b)));
           final anchor = fix != null
               ? 'your location'
@@ -449,6 +461,13 @@ class _CityGuideState extends State<CityGuide> {
                 'Straight-line distances from $anchor.',
                 style: Theme.of(context).textTheme.bodySmall,
               ),
+              NearbyRadius(
+                value: radius,
+                onChanged: (v) => setState(() {
+                  radius = v;
+                  limit = 12;
+                }),
+              ),
               if (!amenities)
                 const Padding(
                   padding: EdgeInsets.only(top: 6),
@@ -461,7 +480,7 @@ class _CityGuideState extends State<CityGuide> {
                   padding: const EdgeInsets.symmetric(vertical: 20),
                   child: Text(
                     amenities
-                        ? 'No saved places in this category here.'
+                        ? 'No places match these filters.'
                         : 'No matching sites.',
                   ),
                 ),

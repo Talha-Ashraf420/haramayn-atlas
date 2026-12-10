@@ -74,6 +74,12 @@ private final class Journey: NSObject, CLLocationManagerDelegate {
   }
   func handle(_ call: FlutterMethodCall, reply: @escaping FlutterResult) {
     switch call.method {
+    case "readPilgrimTool":
+      guard let name = call.arguments as? String else { reply(error("Invalid tool.")); return }
+      reply(store.string(forKey: "pilgrimTool." + name))
+    case "savePilgrimTool":
+      guard let entry = call.arguments as? [String: String], let name = entry["name"], let data = entry["data"] else { reply(error("Invalid tool.")); return }
+      store.set(data, forKey: "pilgrimTool." + name); reply(nil)
     case "tripPlan":
       reply(store.string(forKey: "tripPlan"))
     case "saveTripPlan":

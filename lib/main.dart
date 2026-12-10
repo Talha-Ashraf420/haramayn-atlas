@@ -1,12 +1,14 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart' show mapEquals;
 
 import 'typography.dart';
 
 import 'package:flutter/services.dart';
 
 import 'guide.dart';
+import 'pilgrim_tools.dart';
 import 'trip_planner.dart';
 import 'guide_cover.dart';
 import 'city_guide.dart';
@@ -122,6 +124,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
   Map<Object?, Object?> state = {};
   Timer? poll;
   bool busy = false;
+  bool focusCount = false;
   int get laps => state['laps'] as int? ?? 0;
   String get mode => state['mode'] as String? ?? '';
   String get status => state['status'] as String? ?? '';
@@ -156,7 +159,9 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
 
   Future<void> refresh() async {
     final next = await bridge.invokeMapMethod<Object?, Object?>('state');
-    if (mounted && next != null) setState(() => state = next);
+    if (mounted && next != null && !mapEquals(state, next)) {
+      setState(() => state = next);
+    }
   }
 
   Future<void> act(String method, [Object? arg]) async {
@@ -261,7 +266,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
         children: [
           Expanded(
             child: GuideShortcut(
-              name: 'Masnoon duas',
+              name: 'Duas & adhkar',
               icon: Icons.menu_book_outlined,
               onTap: () => Navigator.push(
                 context,
@@ -298,6 +303,17 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
             ),
           );
         },
+      ),
+      ListTile(
+        contentPadding: EdgeInsets.zero,
+        leading: const Icon(Icons.groups_outlined),
+        title: const Text('Meet-up card'),
+        subtitle: const Text('A landmark and time for your group'),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute<void>(builder: (_) => const MeetingCard()),
+        ),
       ),
       const SizedBox(height: 27),
       const Text(
@@ -384,20 +400,64 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
       'Prepare before boarding and follow the crew’s Meeqat announcement. The road reminders only cover the Dhul Hulayfah stop.',
     ),
     quiet('Read the ihram guide', () => openStage(1)),
+    const PreparationList(
+      storageKey: 'meeqatPrep',
+      title: 'Before the Meeqat',
+      tasks: [
+        'Confirm the route with my group',
+        'Keep my ihram clothing ready',
+        'Review the intention and Talbiyah',
+      ],
+    ),
   ];
   List<Widget> tawaf() {
     final tracking = mode == 'tawaf' || mode == 'practice';
     final log = state['log'] as String? ?? '';
+    if (focusCount) {
+      return [
+        title('Tawaf counter'),
+        const SizedBox(height: 18),
+        TawafRing(laps),
+        const SizedBox(height: 16),
+        action('Add lap', Icons.add, laps < 7 ? () => act('adjust', 1) : null),
+        quiet('Undo lap', laps > 0 ? () => act('adjust', -1) : null),
+        if (tracking) bodyText(status),
+        OutlinedButton.icon(
+          onPressed: () => setState(() => focusCount = false),
+          icon: const Icon(Icons.close_fullscreen),
+          label: const Text('Exit focus mode'),
+        ),
+      ];
+    }
     return [
       title('Tawaf counter'),
       const SizedBox(height: 22),
       TawafRing(laps),
+      Align(
+        alignment: Alignment.centerRight,
+        child: TextButton.icon(
+          onPressed: () => setState(() => focusCount = true),
+          icon: const Icon(Icons.open_in_full, size: 16),
+          label: const Text('Focus mode'),
+        ),
+      ),
       Row(
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
         children: [
           quiet('Undo lap', laps > 0 ? () => act('adjust', -1) : null),
           quiet('Add lap', laps < 7 ? () => act('adjust', 1) : null),
         ],
+      ),
+      ListTile(
+        contentPadding: EdgeInsets.zero,
+        leading: const Icon(Icons.swap_horiz),
+        title: const Text('Sa‘i counter'),
+        subtitle: const Text('Track the seven walks between Safa and Marwah'),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute<void>(builder: (_) => const SaiCounter()),
+        ),
       ),
       if (tracking) ...[
         label(
@@ -423,6 +483,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           mode.isEmpty ? () => start('tawaf') : null,
         ),
         ExpansionTile(
+          key: const PageStorageKey('tawafPractice'),
           tilePadding: EdgeInsets.zero,
           title: const Text('Practise near home'),
           leading: const Icon(Icons.directions_walk),
@@ -538,7 +599,30 @@ class GuideDetail extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = stages[index];
     return Scaffold(
-      appBar: AppBar(title: const Text('Umrah guide')),
+      appBar: AppBar(
+        title: const Text('Umrah guide'),
+        actions: [
+          PopupMenuButton<int>(
+            tooltip: 'Jump to step',
+            initialValue: index,
+            icon: const Icon(Icons.format_list_numbered),
+            itemBuilder: (_) => [
+              for (final (n, stage) in stages.indexed)
+                PopupMenuItem(value: n, child: Text('${n + 1}. ${stage.name}')),
+            ],
+            onSelected: (n) async {
+              if (n == index) return;
+              await bridge.invokeMethod('stage', n);
+              if (context.mounted) {
+                Navigator.pushReplacement(
+                  context,
+                  MaterialPageRoute<void>(builder: (_) => GuideDetail(n)),
+                );
+              }
+            },
+          ),
+        ],
+      ),
       bottomNavigationBar: index == stages.length - 1
           ? null
           : SafeArea(
@@ -582,6 +666,15 @@ class GuideDetail extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 18),
+            if (index == 5)
+              OutlinedButton.icon(
+                onPressed: () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(builder: (_) => const SaiCounter()),
+                ),
+                icon: const Icon(Icons.swap_horiz),
+                label: const Text('Open Sa‘i counter'),
+              ),
             Text(
               s.instruction,
               style: const TextStyle(fontSize: 17, height: 1.6),

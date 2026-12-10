@@ -832,6 +832,23 @@ class _CityMapState extends State<CityMap> with WidgetsBindingObserver {
                                       : 'Refresh route',
                                 ),
                               ),
+                            if (route == null)
+                              TextButton.icon(
+                                onPressed: () => Navigator.push(
+                                  context,
+                                  MaterialPageRoute<void>(
+                                    builder: (_) => MeetingCard(
+                                      suggestedPlace:
+                                          '${focus.name}, ${focus.city}',
+                                    ),
+                                  ),
+                                ),
+                                icon: const Icon(
+                                  Icons.groups_outlined,
+                                  size: 18,
+                                ),
+                                label: const Text('Meet here'),
+                              ),
                             if (route != null) ...[
                               FilledButton.tonalIcon(
                                 onPressed: () => showSteps(route!),

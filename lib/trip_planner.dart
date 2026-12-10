@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import 'city_guide.dart';
 import 'trip_plan.dart';
+import 'pilgrim_tools.dart';
 import 'nearby_stops.dart';
 import 'typography.dart';
 
@@ -20,6 +21,7 @@ class TripPlanner extends StatefulWidget {
 class _TripPlannerState extends State<TripPlanner> {
   TripPlan? plan;
   int day = 0;
+  bool remainingOnly = false;
   bool loading = true, saving = false, failed = false;
   @override
   void initState() {
@@ -299,6 +301,14 @@ class _TripPlannerState extends State<TripPlanner> {
         appBar: AppBar(
           title: const Text('Trip planner'),
           actions: [
+            IconButton(
+              tooltip: 'Meet-up card',
+              icon: const Icon(Icons.groups_outlined),
+              onPressed: () => Navigator.push(
+                context,
+                MaterialPageRoute<void>(builder: (_) => const MeetingCard()),
+              ),
+            ),
             if (trip != null)
               PopupMenuButton<String>(
                 enabled: !saving,
@@ -410,138 +420,162 @@ class _TripPlannerState extends State<TripPlanner> {
                           style: Theme.of(context).textTheme.labelMedium,
                         ),
                         const Divider(),
-                        for (final (i, item) in items.indexed) ...[
-                          Row(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Checkbox(
-                                value: item.done,
-                                semanticLabel: item.title,
-                                onChanged: (v) => changeItems(
-                                  (items) => items[i] = item.changed(done: v),
-                                ),
-                              ),
-                              Expanded(
-                                child: Padding(
-                                  padding: const EdgeInsets.symmetric(
-                                    vertical: 8,
+                        if (items.isNotEmpty)
+                          Align(
+                            alignment: Alignment.centerLeft,
+                            child: FilterChip(
+                              label: const Text('Still to do'),
+                              selected: remainingOnly,
+                              onSelected: (v) =>
+                                  setState(() => remainingOnly = v),
+                            ),
+                          ),
+                        if (items.isNotEmpty &&
+                            remainingOnly &&
+                            items.every((item) => item.done))
+                          const Text('Everything on this day is checked.'),
+                        for (final (i, item) in items.indexed)
+                          if (!remainingOnly || !item.done) ...[
+                            Row(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Checkbox(
+                                  value: item.done,
+                                  semanticLabel: item.title,
+                                  onChanged: (v) => changeItems(
+                                    (items) => items[i] = item.changed(done: v),
                                   ),
-                                  child: Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        [
-                                          item.slot,
-                                          if (item.practice.isNotEmpty)
-                                            'Optional amaal',
-                                        ].join(' · '),
-                                        style: Theme.of(context)
-                                            .textTheme
-                                            .labelMedium,
-                                      ),
-                                      const SizedBox(height: 3),
-                                      Text(
-                                        item.title,
-                                        style: Theme.of(context)
-                                            .textTheme
-                                            .titleMedium,
-                                      ),
-                                      if (item.note.isNotEmpty)
-                                        Padding(
-                                          padding: const EdgeInsets.only(
-                                            top: 4,
-                                          ),
-                                          child: Text(
-                                            item.note,
-                                            style: const TextStyle(height: 1.4),
-                                          ),
+                                ),
+                                Expanded(
+                                  child: Padding(
+                                    padding: const EdgeInsets.symmetric(
+                                      vertical: 8,
+                                    ),
+                                    child: Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          [
+                                            item.slot,
+                                            if (item.practice.isNotEmpty)
+                                              'Optional amaal',
+                                          ].join(' · '),
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .labelMedium,
                                         ),
-                                      if (item.stop case final stop?) ...[
-                                        TextButton.icon(
-                                          onPressed: () => showStop(stop),
-                                          icon: const Icon(
-                                            Icons.map_outlined,
-                                            size: 18,
-                                          ),
-                                          label: Text('Map · ${stop.category}'),
+                                        const SizedBox(height: 3),
+                                        Text(
+                                          item.title,
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .titleMedium,
                                         ),
-                                        TextButton.icon(
-                                          onPressed: () => addStop(after: i),
-                                          icon: const Icon(
-                                            Icons.near_me_outlined,
-                                            size: 18,
-                                          ),
-                                          label: const Text(
-                                            'Amenities near here',
-                                          ),
-                                        ),
-                                        for (final entry
-                                            in item.purchases.entries)
-                                          CheckboxListTile(
-                                            contentPadding: EdgeInsets.zero,
-                                            dense: true,
-                                            controlAffinity:
-                                                ListTileControlAffinity.leading,
-                                            title: Text(entry.key),
-                                            value: entry.value,
-                                            onChanged: (checked) => changeItems(
-                                              (items) =>
-                                                  items[i] = item.changed(
-                                                    purchases: {
-                                                      ...item.purchases,
-                                                      entry.key: checked!,
-                                                    },
-                                                  ),
+                                        if (item.note.isNotEmpty)
+                                          Padding(
+                                            padding: const EdgeInsets.only(
+                                              top: 4,
+                                            ),
+                                            child: Text(
+                                              item.note,
+                                              style: const TextStyle(
+                                                height: 1.4,
+                                              ),
                                             ),
                                           ),
-                                      ],
-                                      if (item.guide.isNotEmpty)
-                                        guideLink(
-                                          item.guide,
-                                          trip.days[day].city,
-                                        ),
-                                      if (item.practice.isNotEmpty)
-                                        Builder(
-                                          builder: (context) {
-                                            final p = practices
-                                                .where(
-                                                  (p) => p.id == item.practice,
-                                                )
-                                                .firstOrNull;
-                                            return p == null
-                                                ? const SizedBox.shrink()
-                                                : TextButton(
-                                                    onPressed: () =>
-                                                        openGuideLink(
-                                                          context,
-                                                          Uri.parse(p.url),
+                                        if (item.stop case final stop?) ...[
+                                          TextButton.icon(
+                                            onPressed: () => showStop(stop),
+                                            icon: const Icon(
+                                              Icons.map_outlined,
+                                              size: 18,
+                                            ),
+                                            label: Text(
+                                              'Map · ${stop.category}',
+                                            ),
+                                          ),
+                                          TextButton.icon(
+                                            onPressed: () => addStop(after: i),
+                                            icon: const Icon(
+                                              Icons.near_me_outlined,
+                                              size: 18,
+                                            ),
+                                            label: const Text(
+                                              'Amenities near here',
+                                            ),
+                                          ),
+                                          for (final entry
+                                              in item.purchases.entries)
+                                            CheckboxListTile(
+                                              contentPadding: EdgeInsets.zero,
+                                              dense: true,
+                                              controlAffinity:
+                                                  ListTileControlAffinity
+                                                      .leading,
+                                              title: Text(entry.key),
+                                              value: entry.value,
+                                              onChanged: (checked) =>
+                                                  changeItems(
+                                                    (items) =>
+                                                        items[i] = item.changed(
+                                                          purchases: {
+                                                            ...item.purchases,
+                                                            entry.key: checked!,
+                                                          },
                                                         ),
-                                                    child: Text(p.source),
-                                                  );
-                                          },
-                                        ),
-                                    ],
+                                                  ),
+                                            ),
+                                        ],
+                                        if (item.guide.isNotEmpty)
+                                          guideLink(
+                                            item.guide,
+                                            trip.days[day].city,
+                                          ),
+                                        if (item.practice.isNotEmpty)
+                                          Builder(
+                                            builder: (context) {
+                                              final p = practices
+                                                  .where(
+                                                    (p) =>
+                                                        p.id == item.practice,
+                                                  )
+                                                  .firstOrNull;
+                                              return p == null
+                                                  ? const SizedBox.shrink()
+                                                  : TextButton(
+                                                      onPressed: () =>
+                                                          openGuideLink(
+                                                            context,
+                                                            Uri.parse(p.url),
+                                                          ),
+                                                      child: Text(p.source),
+                                                    );
+                                            },
+                                          ),
+                                      ],
+                                    ),
                                   ),
                                 ),
-                              ),
-                              PopupMenuButton<String>(
-                                tooltip: 'Activity options',
-                                onSelected: (v) => itemAction(v, i),
-                                itemBuilder: (_) => [
-                                  for (final a in [
-                                    'Edit',
-                                    if (i > 0) 'Move up',
-                                    if (i + 1 < items.length) 'Move down',
-                                    'Remove',
-                                  ])
-                                    PopupMenuItem(value: a, child: Text(a)),
-                                ],
-                              ),
-                            ],
-                          ),
-                          const Divider(height: 1),
-                        ],
+                                PopupMenuButton<String>(
+                                  tooltip: 'Activity options',
+                                  onSelected: (v) => itemAction(v, i),
+                                  itemBuilder: (_) => [
+                                    for (final a in [
+                                      'Edit',
+                                      if (!remainingOnly && i > 0) 'Move up',
+                                      if (!remainingOnly &&
+                                          i + 1 < items.length)
+                                        'Move down',
+                                      'Remove',
+                                    ])
+                                      PopupMenuItem(value: a, child: Text(a)),
+                                  ],
+                                ),
+                              ],
+                            ),
+                            const Divider(height: 1),
+                          ],
                         const SizedBox(height: 16),
                         Wrap(
                           spacing: 8,
@@ -623,6 +657,27 @@ class _TripSetupState extends State<TripSetup> {
               },
             ),
             const SizedBox(height: 16),
+            Wrap(
+              spacing: 6,
+              children: [
+                for (final (label, m, d) in [
+                  ('Three days', 2, 1),
+                  ('One week', 4, 3),
+                  ('Two weeks', 8, 6),
+                ])
+                  ActionChip(
+                    label: Text(label),
+                    onPressed: () {
+                      setState(() {
+                        makkah.text = '$m';
+                        madinah.text = '$d';
+                      });
+                      HapticFeedback.selectionClick();
+                    },
+                  ),
+              ],
+            ),
+            const SizedBox(height: 12),
             for (final (label, ctrl) in [
               ('Days in Makkah', makkah),
               ('Days in Madinah', madinah),
@@ -676,9 +731,15 @@ class _TripSetupState extends State<TripSetup> {
   }
 }
 
-class AmaalLibrary extends StatelessWidget {
+class AmaalLibrary extends StatefulWidget {
   final bool canAdd;
   const AmaalLibrary({super.key, required this.canAdd});
+  @override
+  State<AmaalLibrary> createState() => _AmaalLibraryState();
+}
+
+class _AmaalLibraryState extends State<AmaalLibrary> {
+  String? group;
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('Amaal library')),
@@ -692,8 +753,21 @@ class AmaalLibrary extends StatelessWidget {
             'Choose optional acts of worship that suit your time and energy. The suggested time in your plan is flexible.',
           ),
           const SizedBox(height: 16),
-          for (final p in practices)
+          DropdownButtonFormField<String>(
+            isExpanded: true,
+            initialValue: 'All',
+            decoration: const InputDecoration(labelText: 'Type of activity'),
+            items: [
+              for (final g in ['All', ...practices.map((p) => p.group).toSet()])
+                DropdownMenuItem(value: g, child: Text(g)),
+            ],
+            onChanged: (v) => setState(() => group = v == 'All' ? null : v),
+          ),
+          for (final p in practices.where(
+            (p) => group == null || group == p.group,
+          ))
             ExpansionTile(
+              key: ValueKey(p.id),
               tilePadding: EdgeInsets.zero,
               title: Text(p.title),
               subtitle: Text(p.group),
@@ -707,7 +781,7 @@ class AmaalLibrary extends StatelessWidget {
                       onPressed: () => openGuideLink(context, Uri.parse(p.url)),
                       child: Text(p.source),
                     ),
-                    if (canAdd)
+                    if (widget.canAdd)
                       TextButton.icon(
                         onPressed: () => Navigator.pop(context, p),
                         icon: const Icon(Icons.add),
@@ -765,10 +839,24 @@ class _ItemEditorState extends State<ItemEditor> {
           TextField(
             controller: time,
             maxLength: 60,
-            decoration: const InputDecoration(
+            decoration: InputDecoration(
+              suffixIcon: IconButton(
+                tooltip: 'Pick a time',
+                icon: const Icon(Icons.schedule),
+                onPressed: () async {
+                  final t = await showTimePicker(
+                    context: context,
+                    initialTime: TimeOfDay.now(),
+                  );
+                  if (t != null && mounted) {
+                    time.text =
+                        '${t.hour.toString().padLeft(2, '0')}:${t.minute.toString().padLeft(2, '0')}';
+                  }
+                },
+              ),
               labelText: 'When',
               hintText: 'After Asr or 16:30',
-              border: OutlineInputBorder(),
+              border: const OutlineInputBorder(),
             ),
           ),
           TextField(

@@ -7,10 +7,23 @@ Browse the open issues for a task you would enjoy. You can also open an issue to
 | If you want to help with | Start here |
 | --- | --- |
 | A missing shop, amenity or ziyarat site | [Offline city data](assets/cities) and [data credits](THIRD_PARTY_NOTICES.md) |
-| Umrah instructions or a dua | [Guide](lib/guide.dart) and [duas](lib/duas.dart) |
+| Umrah instructions | [Guide](lib/guide.dart) |
+| A dua or dhikr (zikr) | [Offline library](assets/devotions/library.json) and [library tests](test/adhkar_library_test.dart) |
 | A trip-planning interaction | [Trip planner](lib/trip_planner.dart) and [widget tests](test) |
 
 For a place correction, include the city, the place name as shown in the app, and a public map link or OpenStreetMap object ID. For a change to religious guidance, include the passage and its source so a reviewer can check the wording.
+
+## Add a dua or dhikr
+
+You can suggest an entry in a [GitHub issue](https://github.com/Talha-Ashraf420/umrah-companion/issues/new) without installing Flutter. Include the Arabic wording, when it is recited, and a link to the verse or hadith. Translation and transliteration corrections are welcome too.
+
+To add an entry yourself, edit [library.json](assets/devotions/library.json). The app reads this file directly. For a short example, look for the entry with the ID `istighfar`.
+
+1. Check whether the wording and occasion are already covered. Give a new entry a unique `id`. Keep existing IDs when correcting entries so readers keep their bookmarks.
+2. Add a short `title` and an occasion under `group`. Use an existing occasion when it fits. The optional `also` field lists the entry under a second occasion.
+3. Enter the Arabic in `arabic`, the transliteration in `reading`, and the English and Urdu meanings in `meaning` and `urdu`. Use your own wording for meanings or identify a translation that permits redistribution.
+4. Put the verse or hadith reference in `source` and its direct link in `url`. Existing entries link to Quran.com or Sunnah.com. Include a numerical `count` only when the reference supports that number for that occasion. Otherwise omit it.
+5. Run `flutter test test/adhkar_library_test.dart` and include your source in the pull request so reviewers can check both the text and its use.
 
 ## Send a change
 

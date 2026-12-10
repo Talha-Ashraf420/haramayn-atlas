@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:umrah_companion/city_guide.dart';
@@ -16,6 +17,11 @@ void main() {
   testWidgets('Browse offline in either city and find Rawdah and Quba', (
     tester,
   ) async {
+    const channel = MethodChannel('umrah/journey');
+    final messenger =
+        TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+    messenger.setMockMethodCallHandler(channel, (call) async => null);
+    addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
     await tester.pumpWidget(const MaterialApp(home: CityGuide()));
     await tester.pumpAndSettle();
     expect(
@@ -38,6 +44,11 @@ void main() {
     await tester.enterText(find.byType(TextFormField), 'quba');
     await tester.pumpAndSettle();
     expect(find.text('Quba Mosque'), findsOneWidget);
+    await Scrollable.ensureVisible(
+      tester.element(find.text('Quba Mosque')),
+      alignment: 0.5,
+    );
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Quba Mosque'));
     await tester.pumpAndSettle();
     await tester.drag(find.byType(ListView).first, const Offset(0, -350));

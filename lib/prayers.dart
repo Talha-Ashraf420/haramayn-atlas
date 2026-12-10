@@ -200,6 +200,36 @@ class _PrayerJournalState extends State<PrayerJournal> {
                 ? null
                 : (_) => toggle(i),
           ),
+        if (!loading && failure == null)
+          ExpansionTile(
+            key: const PageStorageKey('prayerWeek'),
+            tilePadding: EdgeInsets.zero,
+            leading: const Icon(Icons.view_week_outlined),
+            title: const Text('Last seven days'),
+            children: [
+              Wrap(
+                spacing: 6,
+                runSpacing: 4,
+                children: [
+                  for (var i = 6; i >= 0; i--)
+                    Builder(
+                      builder: (_) {
+                        final d = nowDay.subtract(Duration(days: i)),
+                            total = prayersLogged(days[dateKey(d)] ?? 0);
+                        return ChoiceChip(
+                          label: Text('${loc.formatShortDate(d)} · $total/5'),
+                          selected: selected == d,
+                          onSelected: (_) {
+                            setState(() => selected = d);
+                            HapticFeedback.selectionClick();
+                          },
+                        );
+                      },
+                    ),
+                ],
+              ),
+            ],
+          ),
         const Divider(),
         Row(
           children: [
@@ -349,8 +379,10 @@ class _PrayerJournalState extends State<PrayerJournal> {
         ListTile(
           contentPadding: EdgeInsets.zero,
           leading: const Icon(Icons.auto_stories_outlined, color: _ink),
-          title: const Text('Masnoon duas'),
-          subtitle: const Text('Supplications for daily life'),
+          title: const Text('Duas & adhkar'),
+          subtitle: const Text(
+            'Daily remembrance, Qur’anic duas and travel prayers',
+          ),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Navigator.push(
             context,

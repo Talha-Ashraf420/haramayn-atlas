@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'city_guide.dart';
+import 'pilgrim_tools.dart';
 
 enum _Origin { mosque, stop, gps }
 
@@ -22,6 +23,7 @@ class _NearbyStopsState extends State<NearbyStops> {
   late Future<List<CityPlace>> places = loadCityPlaces();
   late _Origin origin = widget.previous == null ? _Origin.mosque : _Origin.stop;
   Point? gps;
+  int? radius;
   bool locating = false;
   late bool shopping = !widget.showAmenities;
   String category = '', query = '';
@@ -103,6 +105,7 @@ class _NearbyStopsState extends State<NearbyStops> {
                     ('${p.name} ${p.category}').toLowerCase().contains(term))
                   (place: p, metres: distanceMetres(reference, p.point!)),
             ]..sort((a, b) => a.metres.compareTo(b.metres));
+            if (radius != null) results.removeWhere((p) => p.metres > radius!);
             return ListView.builder(
               key: PageStorageKey('stops-${widget.city}'),
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 20),
@@ -191,6 +194,10 @@ class _NearbyStopsState extends State<NearbyStops> {
                         ),
                       ),
                       if (locating) const LinearProgressIndicator(),
+                      NearbyRadius(
+                        value: radius,
+                        onChanged: (v) => setState(() => radius = v),
+                      ),
                       const SizedBox(height: 12),
                       Text(
                         'Straight-line distances · ${results.length} places',

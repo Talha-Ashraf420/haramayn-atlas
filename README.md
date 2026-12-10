@@ -6,12 +6,13 @@ Umrah Companion is an open-source Umrah guide and trip planner for Android and i
 
 - Plan either city first, choose how long to stay and build a day around worship, visits, shopping and rest.
 - Attach a shopping checklist to a stop, find nearby amenities and open walking directions on the in-app map. Online tiles and walking directions need a network connection. Route requests send the start and destination coordinates to the routing service.
+- Search the offline dua and adhkar library by occasion, Arabic wording, transliteration, English or Urdu. Bookmark entries, count a recitation, or save a personal prayer on the device. The collection lives in [library.json](assets/devotions/library.json).
 - Follow the Umrah rites, browse optional amaal with references, and record prayers on a calendar.
 - Try the manual Tawaf counter, experimental GPS circuit detection and Dhul Hulayfah road reminders.
 
 ## Contribute
 
-You can help by correcting a place on the map, checking a reference in the guide, or writing a Flutter test. The contributor guide points to the files for each task. [Good first issues](https://github.com/Talha-Ashraf420/umrah-companion/labels/good%20first%20issue) · [How to contribute](CONTRIBUTING.md)
+[Add a dua or dhikr](CONTRIBUTING.md#add-a-dua-or-dhikr) to the offline library, or suggest one with a source in a GitHub issue. You can also correct a place on the map, check a reference in the guide, or write a Flutter test. The contributor guide points to the files for each task. [Good first issues](https://github.com/Talha-Ashraf420/umrah-companion/labels/good%20first%20issue) · [How to contribute](CONTRIBUTING.md)
 
 ## Run locally
 

@@ -22,6 +22,13 @@ class MainActivity : FlutterActivity() {
         super.configureFlutterEngine(flutterEngine)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger,"umrah/journey").setMethodCallHandler { call, result ->
             when (call.method) {
+                "readPilgrimTool" -> result.success(prefs.getString("pilgrimTool." + call.arguments, null))
+                "savePilgrimTool" -> {
+                    val name = call.argument<String>("name")
+                    val data = call.argument<String>("data")
+                    if (name == null || data == null) result.error("tool", "Invalid tool.", null)
+                    else { prefs.edit().putString("pilgrimTool." + name, data).apply(); result.success(null) }
+                }
                 "tripPlan" -> result.success(prefs.getString("tripPlan", null))
                 "saveTripPlan" -> {
                     val plan = call.arguments as? String
