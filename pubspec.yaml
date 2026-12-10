@@ -1,5 +1,5 @@
 name: umrah_companion
-description: "An offline Umrah guide and trip planner for Android and iOS."
+description: "Haramayn Atlas helps pilgrims plan Umrah, follow the rites offline, count Tawaf and Sa‘i, and keep a prayer journal in Makkah and Madinah."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.13.0+15
+version: 1.14.1+17
 
 environment:
   sdk: ^3.13.3
@@ -63,6 +63,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/devotions/library.json
+    - assets/brand/atlas-mark.png
     - assets/art/guide-cover.jpg
     - assets/cities/
 

@@ -7,7 +7,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.VIBRATE" />
     <application
-        android:label="Umrah Companion"
+        android:label="Haramayn Atlas"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <service android:name=".JourneyService" android:foregroundServiceType="location" android:exported="false" />

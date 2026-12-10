@@ -148,7 +148,7 @@ private final class Journey: NSObject, CLLocationManagerDelegate {
     guard let request = pending else { return }
     pending = nil
     guard allowed, location.accuracyAuthorization == .fullAccuracy else {
-      request.reply(error("Enable precise location while using Umrah Companion in iPhone Settings.")); return
+      request.reply(error("Enable precise location while using Haramayn Atlas in iPhone Settings.")); return
     }
     notifications.requestAuthorization(options:[.alert,.sound]) { granted, _ in
       DispatchQueue.main.async {

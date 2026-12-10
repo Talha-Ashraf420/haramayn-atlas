@@ -8,7 +8,7 @@ Ziyarat entries include descriptions and visitor references. The app links to Nu
 
 ## Typefaces and artwork
 
-The Instrument Serif and Instrument Sans font files in `assets/type` are distributed under the SIL Open Font License 1.1. The guide cover is an AI-generated illustration created for Umrah Companion. [Instrument Serif license](assets/type/OFL.txt) · [Instrument Sans license](assets/type/instrument-sans/OFL.txt)
+The Instrument Serif and Instrument Sans font files in `assets/type` are distributed under the SIL Open Font License 1.1. The guide cover and the Haramayn Atlas logo were created for this project using image generation. [Instrument Serif license](assets/type/OFL.txt) · [Instrument Sans license](assets/type/instrument-sans/OFL.txt)
 
 ## Prayer time calculations
 

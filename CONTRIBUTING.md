@@ -1,4 +1,4 @@
-# Contributing to Umrah Companion
+# Contributing to Haramayn Atlas
 
 Browse the open issues for a task you would enjoy. You can also open an issue to report a map correction, a problem you encountered during a trip, or a suggested change to the guide. [Good first issues](https://github.com/Talha-Ashraf420/umrah-companion/labels/good%20first%20issue) · [All issues](https://github.com/Talha-Ashraf420/umrah-companion/issues)
 

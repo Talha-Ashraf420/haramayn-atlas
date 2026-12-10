@@ -1,15 +1,31 @@
-# Umrah Companion — offline Umrah guide and trip planner
+<img src="docs/images/atlas-icon.png" alt="Haramayn Atlas logo" width="72">
 
-Umrah Companion is an open-source Umrah guide and trip planner for Android and iOS, built with Flutter and Dart. It helps pilgrims plan their days in Makkah (Mecca) and Madinah (Medina). The guide, duas, trip itinerary, prayer journal and place directory work offline. Plans and checklists are saved on the device.
+# Haramayn Atlas — offline Umrah guide and trip planner
+
+Haramayn Atlas is a free, open-source Umrah companion for iPhone and Android. Prepare for your trip to Makkah and Madinah, follow the seven-step Umrah guide, and keep count during Tawaf and Sa‘i. Between visits, find a dua for the moment or record the day’s prayers.
+
+The guide, dua and adhkar library, prayer journal, itinerary and city directory work offline. Map tiles and walking directions need an internet connection.
 
 [Explore the app](https://talha-ashraf420.github.io/umrah-companion/) · [Read the dua and adhkar library](https://talha-ashraf420.github.io/umrah-companion/duas/) · [Contribute](CONTRIBUTING.md)
+
+## Screenshots
+
+| Umrah guide | Tawaf counter | Prayer journal |
+|:---:|:---:|:---:|
+| <a href="docs/images/screenshots/umrah-guide.png"><img src="docs/images/screenshots/umrah-guide.png" alt="Resume the seven-step guide at Enter ihram." width="200"></a> | <a href="docs/images/screenshots/tawaf-counter.png"><img src="docs/images/screenshots/tawaf-counter.png" alt="Four of seven circuits recorded, with controls to add or undo a lap." width="200"></a> | <a href="docs/images/screenshots/prayer-journal.png"><img src="docs/images/screenshots/prayer-journal.png" alt="Five daily prayers checked off above the monthly prayer calendar." width="200"></a> |
+
+| City guide | Makkah map |
+|:---:|:---:|
+| <a href="docs/images/screenshots/city-guide.png"><img src="docs/images/screenshots/city-guide.png" alt="A list of ziyarat places in Makkah, ordered by distance from Masjid al-Haram." width="200"></a> | <a href="docs/images/screenshots/makkah-map.png"><img src="docs/images/screenshots/makkah-map.png" alt="Grouped place markers around Masjid al-Haram." width="200"></a> |
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 ## What you can do
 
 - Open **Guide → Airport to airport** to record outbound and return flights, transfers and separate hotel details for Makkah and Madinah. Choose either city first and resume your stage offline. At your hotel, pin the entrance to sort nearby amenities from there. The driver view shows only the hotel name and address.
 - See all five calculated prayer start times for either city, in Saudi time. The timetable uses [Adhan Dart](https://pub.dev/packages/adhan_dart) with Umm al-Qura parameters, a choice of Asr calculation and a manual Ramadan Isha setting for the selected date. Confirm local mosque and congregation times separately.
 
-- Share a dated itinerary with family from the trip planner. Review the message, optionally add saved meeting details, then copy it or choose a messaging app. Recipients do not need Umrah Companion.
+- Share a dated itinerary with family from the trip planner. Review the message, optionally add saved meeting details, then copy it or choose a messaging app. Recipients do not need Haramayn Atlas.
 - Plan either city first, choose how long to stay and build a day around worship, visits, shopping and rest.
 - Open the City guide to switch between Makkah and Madinah, search the offline directory, or browse ziyarat, amenities and shops. Tap a place to read its details, view its map pin where available, or add it to a day in that city. Tap **Near me** to sort by your position.
 - Attach a shopping checklist to a stop, find nearby amenities and open walking directions on the in-app map. Online tiles and walking directions need a network connection. Route requests send the start and destination coordinates to the routing service.

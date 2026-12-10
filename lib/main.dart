@@ -26,7 +26,7 @@ class Companion extends StatelessWidget {
   const Companion({super.key});
   @override
   Widget build(BuildContext context) => MaterialApp(
-    title: 'Umrah Companion',
+    title: 'Haramayn Atlas',
     debugShowCheckedModeBanner: false,
     theme: ThemeData(
       colorScheme: ColorScheme.fromSeed(
@@ -554,10 +554,15 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           if (tab == 0) ...[
             const Row(
               children: [
-                Icon(Icons.auto_stories_outlined, size: 16),
+                Image(
+                  image: AssetImage('assets/brand/atlas-mark.png'),
+                  width: 28,
+                  height: 28,
+                  excludeFromSemantics: true,
+                ),
                 SizedBox(width: 8),
                 Text(
-                  'Umrah Companion',
+                  'Haramayn Atlas',
                   style: TextStyle(
                     color: Color(0xff595959),
                     fontSize: 13,
