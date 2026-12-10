@@ -8,6 +8,7 @@ import 'typography.dart';
 import 'package:flutter/services.dart';
 
 import 'guide.dart';
+import 'airport_journey.dart';
 import 'pilgrim_tools.dart';
 import 'trip_planner.dart';
 import 'guide_cover.dart';
@@ -286,6 +287,19 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
             ),
           ),
         ],
+      ),
+      ListTile(
+        contentPadding: EdgeInsets.zero,
+        leading: const Icon(Icons.flight_takeoff_outlined),
+        title: const Text('Airport to airport'),
+        subtitle: const Text('Flights, hotels, transfers and worship'),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute<void>(
+            builder: (_) => AirportJourney(rites: (_) => const GuideDetail(0)),
+          ),
+        ),
       ),
       ListTile(
         contentPadding: EdgeInsets.zero,

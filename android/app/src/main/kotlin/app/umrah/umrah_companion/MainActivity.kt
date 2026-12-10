@@ -22,6 +22,23 @@ class MainActivity : FlutterActivity() {
         super.configureFlutterEngine(flutterEngine)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger,"umrah/journey").setMethodCallHandler { call, result ->
             when (call.method) {
+                "shareDayPlan" -> {
+                    val text = call.arguments as? String
+                    if (text.isNullOrBlank()) {
+                        result.error("share", "Empty day plan", null)
+                    } else {
+                        val message = Intent(Intent.ACTION_SEND).apply {
+                            type = "text/plain"
+                            putExtra(Intent.EXTRA_TEXT, text)
+                        }
+                        try {
+                            startActivity(Intent.createChooser(message, "Share day plan"))
+                            result.success(null)
+                        } catch (_: android.content.ActivityNotFoundException) {
+                            result.error("share", "Sharing unavailable", null)
+                        }
+                    }
+                }
                 "readPilgrimTool" -> result.success(prefs.getString("pilgrimTool." + call.arguments, null))
                 "savePilgrimTool" -> {
                     val name = call.argument<String>("name")

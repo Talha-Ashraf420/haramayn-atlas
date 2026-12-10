@@ -25,6 +25,10 @@ To add an entry yourself, edit [library.json](assets/devotions/library.json). Th
 4. Put the verse or hadith reference in `source` and its direct link in `url`. Existing entries link to Quran.com or Sunnah.com. Include a numerical `count` only when the reference supports that number for that occasion. Otherwise omit it.
 5. Run `flutter test test/adhkar_library_test.dart` and include your source in the pull request so reviewers can check both the text and its use.
 
+## Update the public guide
+
+After changing the bundled library or app version, run `python3 tool/build_site.py` from the repository root. Include the updated pages in `docs/` in your pull request. GitHub Pages publishes that directory from `main`.
+
 ## Send a change
 
 Fork the repository, create a branch, and follow the local setup instructions. For a code change, run the checks below and mention the result in your pull request. For a documentation correction, a short explanation and the reference you checked are enough. [Local setup](README.md#run-locally)

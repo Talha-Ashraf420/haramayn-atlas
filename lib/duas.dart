@@ -103,7 +103,8 @@ Future<List<Devotion>> loadDevotions() async {
 }
 
 class DuaLibrary extends StatefulWidget {
-  const DuaLibrary({super.key});
+  final String initialGroup;
+  const DuaLibrary({super.key, this.initialGroup = 'All occasions'});
   @override
   State<DuaLibrary> createState() => _DuaLibraryState();
 }
@@ -111,7 +112,8 @@ class DuaLibrary extends StatefulWidget {
 class _DuaLibraryState extends State<DuaLibrary> {
   late Future<List<Devotion>> catalog = loadDevotions();
   final search = TextEditingController();
-  String group = 'All occasions', view = 'All';
+  late String group = widget.initialGroup;
+  String view = 'All';
   @override
   void dispose() {
     search.dispose();

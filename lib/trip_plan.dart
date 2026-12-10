@@ -99,6 +99,38 @@ const practices = <Practice>[
     url: 'https://sunnah.com/bukhari:1194',
     group: 'Madinah',
   ),
+  (
+    id: 'regular-sunnah',
+    title: 'Make time for regular Sunnah prayers',
+    detail: 'The narration describes twelve rak‘ahs across the day and night. Ask your imam how to observe your usual practice while travelling.',
+    source: 'Sahih Muslim 728a',
+    url: 'https://sunnah.com/muslim:728a',
+    group: 'Prayer',
+  ),
+  (
+    id: 'mosque-greeting',
+    title: 'Greet the mosque with prayer',
+    detail: 'When entering a mosque, the narration describes praying two rak‘ahs before sitting. For arrival in ihram at the Sacred Mosque, follow the Umrah rites guide.',
+    source: 'Sahih al-Bukhari 444',
+    url: 'https://sunnah.com/bukhari:444',
+    group: 'Prayer',
+  ),
+  (
+    id: 'greeting',
+    title: 'Welcome someone warmly',
+    detail: 'Greet a fellow pilgrim with a cheerful face. Even a small kindness can matter to someone far from home.',
+    source: 'Sahih Muslim 2626',
+    url: 'https://sunnah.com/muslim:2626',
+    group: 'Service',
+  ),
+  (
+    id: 'food',
+    title: 'Share a meal and offer salam',
+    detail: 'Invite a companion to eat or offer food to someone who needs it. Greet people whether you already know them or are meeting them for the first time.',
+    source: 'Sahih al-Bukhari 12',
+    url: 'https://sunnah.com/bukhari:12',
+    group: 'Service',
+  ),
 ];
 
 class TripItem {

@@ -1,10 +1,17 @@
-# Umrah Companion
+# Umrah Companion — offline Umrah guide and trip planner
 
 Umrah Companion is an open-source Umrah guide and trip planner for Android and iOS, built with Flutter and Dart. It helps pilgrims plan their days in Makkah (Mecca) and Madinah (Medina). The guide, duas, trip itinerary, prayer journal and place directory work offline. Plans and checklists are saved on the device.
 
+[Explore the app](https://talha-ashraf420.github.io/umrah-companion/) · [Read the dua and adhkar library](https://talha-ashraf420.github.io/umrah-companion/duas/) · [Contribute](CONTRIBUTING.md)
+
 ## What you can do
 
+- Open **Guide → Airport to airport** to record outbound and return flights, transfers and separate hotel details for Makkah and Madinah. Choose either city first and resume your stage offline. At your hotel, pin the entrance to sort nearby amenities from there. The driver view shows only the hotel name and address.
+- See all five calculated prayer start times for either city, in Saudi time. The timetable uses [Adhan Dart](https://pub.dev/packages/adhan_dart) with Umm al-Qura parameters, a choice of Asr calculation and a manual Ramadan Isha setting for the selected date. Confirm local mosque and congregation times separately.
+
+- Share a dated itinerary with family from the trip planner. Review the message, optionally add saved meeting details, then copy it or choose a messaging app. Recipients do not need Umrah Companion.
 - Plan either city first, choose how long to stay and build a day around worship, visits, shopping and rest.
+- Open the City guide to switch between Makkah and Madinah, search the offline directory, or browse ziyarat, amenities and shops. Tap a place to read its details, view its map pin where available, or add it to a day in that city. Tap **Near me** to sort by your position.
 - Attach a shopping checklist to a stop, find nearby amenities and open walking directions on the in-app map. Online tiles and walking directions need a network connection. Route requests send the start and destination coordinates to the routing service.
 - Search the offline dua and adhkar library by occasion, Arabic wording, transliteration, English or Urdu. Bookmark entries, count a recitation, or save a personal prayer on the device. The collection lives in [library.json](assets/devotions/library.json).
 - Follow the Umrah rites, browse optional amaal with references, and record prayers on a calendar.

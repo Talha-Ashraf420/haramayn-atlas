@@ -5,6 +5,7 @@ import 'typography.dart';
 import 'package:flutter/services.dart';
 
 import 'duas.dart';
+import 'city_prayer_times.dart';
 
 const _ink = Color(0xff171717);
 const _shades = [
@@ -376,6 +377,17 @@ class _PrayerJournalState extends State<PrayerJournal> {
         const Text('Consecutive days with all five prayers logged.'),
         const SizedBox(height: 18),
         const Divider(),
+        Align(
+          alignment: Alignment.centerLeft,
+          child: TextButton.icon(
+            onPressed: () => Navigator.push(
+              context,
+              MaterialPageRoute<void>(builder: (_) => const CityPrayerTimes()),
+            ),
+            icon: const Icon(Icons.schedule),
+            label: const Text('Makkah and Madinah prayer times'),
+          ),
+        ),
         ListTile(
           contentPadding: EdgeInsets.zero,
           leading: const Icon(Icons.auto_stories_outlined, color: _ink),

@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import 'city_guide.dart';
 import 'trip_plan.dart';
+import 'share_day.dart';
 import 'pilgrim_tools.dart';
 import 'nearby_stops.dart';
 import 'typography.dart';
@@ -29,7 +30,7 @@ class _TripPlannerState extends State<TripPlanner> {
     load();
   }
 
-  Future<void> load() async {
+  Future<void> load({bool keepDay = false}) async {
     setState(() {
       loading = true;
       failed = false;
@@ -40,7 +41,9 @@ class _TripPlannerState extends State<TripPlanner> {
       if (mounted) {
         setState(() {
           plan = read;
-          day = read?.initialDay(DateTime.now()) ?? 0;
+          day = keepDay && read != null
+              ? day.clamp(0, read.days.length - 1)
+              : read?.initialDay(DateTime.now()) ?? 0;
         });
       }
     } catch (_) {
@@ -138,6 +141,17 @@ class _TripPlannerState extends State<TripPlanner> {
     });
   }
 
+  Future<void> shareDay(TripPlan trip) async {
+    final selected = day == 0 ? await dayPicker(trip, travelOnly: true) : day;
+    if (selected == null || !mounted) return;
+    await Navigator.push<void>(
+      context,
+      MaterialPageRoute(
+        builder: (_) => ShareDay(trip: trip, day: selected),
+      ),
+    );
+  }
+
   Future<void> addStop({int? after}) async {
     if (day == 0) {
       final chosen = await dayPicker(plan!, travelOnly: true);
@@ -173,7 +187,10 @@ class _TripPlannerState extends State<TripPlanner> {
       final current = places
           .where(
             (p) =>
-                p.city == saved.city && saved.osm != null && p.osm == saved.osm,
+                p.city == saved.city &&
+                (saved.osm == null
+                    ? p.category == saved.category && p.name == saved.name
+                    : p.osm == saved.osm),
           )
           .firstOrNull;
       final pin = current ?? saved;
@@ -182,7 +199,7 @@ class _TripPlannerState extends State<TripPlanner> {
         MaterialPageRoute(
           builder: (_) => CityMap(
             city: pin.city,
-            filter: pin.category,
+            filter: pin.category.isEmpty ? 'Ziyarah' : pin.category,
             places: current == null ? [...places, saved] : places,
             selected: pin,
           ),
@@ -215,7 +232,11 @@ class _TripPlannerState extends State<TripPlanner> {
       'rawdah' => ('Rawdah visits and permits', (_) => const RawdahGuide()),
       _ => (
         'Open ziyarat guide',
-        (_) => CityGuide(initialCity: city, showZiyarah: true),
+        (_) => CityGuide(
+          initialCity: city,
+          showZiyarah: true,
+          onTripSaved: () => load(keepDay: true),
+        ),
       ),
     };
     return TextButton(
@@ -407,6 +428,14 @@ class _TripPlannerState extends State<TripPlanner> {
                             ),
                           ),
                         ),
+                        Align(
+                          alignment: Alignment.centerLeft,
+                          child: OutlinedButton.icon(
+                            icon: const Icon(Icons.ios_share_outlined),
+                            label: const Text('Share day plan'),
+                            onPressed: () => shareDay(trip),
+                          ),
+                        ),
                         const SizedBox(height: 12),
                         Text(
                           day == 0
@@ -492,7 +521,7 @@ class _TripPlannerState extends State<TripPlanner> {
                                               size: 18,
                                             ),
                                             label: Text(
-                                              'Map · ${stop.category}',
+                                              'Map · ${stop.category.isEmpty ? 'Ziyarah' : stop.category}',
                                             ),
                                           ),
                                           TextButton.icon(

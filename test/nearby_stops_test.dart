@@ -48,7 +48,8 @@ void main() {
             scrollable: find.byType(Scrollable).first,
           );
         }
-        await t.ensureVisible(f.last);
+        await Scrollable.ensureVisible(t.element(f.last), alignment: 0.5);
+        await t.pumpAndSettle();
         await t.tap(f.last);
         await t.pumpAndSettle();
       }

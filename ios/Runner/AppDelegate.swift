@@ -74,6 +74,23 @@ private final class Journey: NSObject, CLLocationManagerDelegate {
   }
   func handle(_ call: FlutterMethodCall, reply: @escaping FlutterResult) {
     switch call.method {
+    case "shareDayPlan":
+      guard let text = call.arguments as? String, !text.isEmpty,
+            let window = UIApplication.shared.connectedScenes.compactMap({ $0 as? UIWindowScene })
+              .filter({ $0.activationState == .foregroundActive }).flatMap({ $0.windows })
+              .first(where: { $0.isKeyWindow }),
+            var presenter = window.rootViewController else {
+        reply(error("Sharing unavailable.")); return
+      }
+      while let next = presenter.presentedViewController { presenter = next }
+      let sheet = UIActivityViewController(activityItems: [text], applicationActivities: nil)
+      if let popover = sheet.popoverPresentationController {
+        popover.sourceView = presenter.view
+        popover.sourceRect = CGRect(x: presenter.view.bounds.midX, y: presenter.view.bounds.midY, width: 1, height: 1)
+        popover.permittedArrowDirections = []
+      }
+      sheet.completionWithItemsHandler = { _, _, _, _ in reply(nil) }
+      presenter.present(sheet, animated: true)
     case "readPilgrimTool":
       guard let name = call.arguments as? String else { reply(error("Invalid tool.")); return }
       reply(store.string(forKey: "pilgrimTool." + name))

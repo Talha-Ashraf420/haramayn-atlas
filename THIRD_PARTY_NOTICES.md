@@ -10,6 +10,32 @@ Ziyarat entries include descriptions and visitor references. The app links to Nu
 
 The Instrument Serif and Instrument Sans font files in `assets/type` are distributed under the SIL Open Font License 1.1. The guide cover is an AI-generated illustration created for Umrah Companion. [Instrument Serif license](assets/type/OFL.txt) · [Instrument Sans license](assets/type/instrument-sans/OFL.txt)
 
+## Prayer time calculations
+
+The city timetables use [Adhan Dart](https://pub.dev/packages/adhan_dart). Its MIT license follows.
+
+MIT License
+
+Copyright (c) 2020 prayer-timetable<https://github.com/prayer-timetable>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 ## Flutter and packages
 
 Flutter template material is distributed under the Flutter Authors’ BSD license, reproduced below. Individual Dart packages retain their upstream licenses. The pinned package versions are listed in [pubspec.lock](pubspec.lock).
