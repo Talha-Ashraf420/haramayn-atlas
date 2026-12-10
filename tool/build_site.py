@@ -7,8 +7,8 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs"
-BASE = "https://talha-ashraf420.github.io/umrah-companion/"
-REPO = "https://github.com/Talha-Ashraf420/umrah-companion"
+BASE = "https://talha-ashraf420.github.io/haramayn-atlas/"
+REPO = "https://github.com/Talha-Ashraf420/haramayn-atlas"
 CONTRIBUTE = REPO + "/blob/main/CONTRIBUTING.md#add-a-dua-or-dhikr"
 data = json.loads((ROOT / "assets/devotions/library.json").read_text())
 version = re.search(r"^version: ([\d.]+)", (ROOT / "pubspec.yaml").read_text(), re.M)[1]

@@ -6,7 +6,7 @@ Haramayn Atlas is a free, open-source Umrah companion for iPhone and Android. Pr
 
 The guide, dua and adhkar library, prayer journal, itinerary and city directory work offline. Map tiles and walking directions need an internet connection.
 
-[Explore the app](https://talha-ashraf420.github.io/umrah-companion/) · [Read the dua and adhkar library](https://talha-ashraf420.github.io/umrah-companion/duas/) · [Contribute](CONTRIBUTING.md)
+[Explore the app](https://talha-ashraf420.github.io/haramayn-atlas/) · [Read the dua and adhkar library](https://talha-ashraf420.github.io/haramayn-atlas/duas/) · [Contribute](CONTRIBUTING.md)
 
 ## Screenshots
 
@@ -35,7 +35,7 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 
 ## Contribute
 
-[Add a dua or dhikr](CONTRIBUTING.md#add-a-dua-or-dhikr) to the offline library, or suggest one with a source in a GitHub issue. You can also correct a place on the map, check a reference in the guide, or write a Flutter test. The contributor guide points to the files for each task. [Good first issues](https://github.com/Talha-Ashraf420/umrah-companion/labels/good%20first%20issue) · [How to contribute](CONTRIBUTING.md)
+[Add a dua or dhikr](CONTRIBUTING.md#add-a-dua-or-dhikr) to the offline library, or suggest one with a source in a GitHub issue. You can also correct a place on the map, check a reference in the guide, or write a Flutter test. The contributor guide points to the files for each task. [Good first issues](https://github.com/Talha-Ashraf420/haramayn-atlas/labels/good%20first%20issue) · [How to contribute](CONTRIBUTING.md)
 
 ## Run locally
 

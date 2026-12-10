@@ -1,6 +1,6 @@
 # Contributing to Haramayn Atlas
 
-Browse the open issues for a task you would enjoy. You can also open an issue to report a map correction, a problem you encountered during a trip, or a suggested change to the guide. [Good first issues](https://github.com/Talha-Ashraf420/umrah-companion/labels/good%20first%20issue) · [All issues](https://github.com/Talha-Ashraf420/umrah-companion/issues)
+Browse the open issues for a task you would enjoy. You can also open an issue to report a map correction, a problem you encountered during a trip, or a suggested change to the guide. [Good first issues](https://github.com/Talha-Ashraf420/haramayn-atlas/labels/good%20first%20issue) · [All issues](https://github.com/Talha-Ashraf420/haramayn-atlas/issues)
 
 ## Find the right file
 
@@ -15,7 +15,7 @@ For a place correction, include the city, the place name as shown in the app, an
 
 ## Add a dua or dhikr
 
-You can suggest an entry in a [GitHub issue](https://github.com/Talha-Ashraf420/umrah-companion/issues/new) without installing Flutter. Include the Arabic wording, when it is recited, and a link to the verse or hadith. Translation and transliteration corrections are welcome too.
+You can suggest an entry in a [GitHub issue](https://github.com/Talha-Ashraf420/haramayn-atlas/issues/new) without installing Flutter. Include the Arabic wording, when it is recited, and a link to the verse or hadith. Translation and transliteration corrections are welcome too.
 
 To add an entry yourself, edit [library.json](assets/devotions/library.json). The app reads this file directly. For a short example, look for the entry with the ID `istighfar`.
 
