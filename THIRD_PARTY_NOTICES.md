@@ -65,3 +65,15 @@ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
 ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+## Quran text and paraah index
+
+The reader bundles Tanzil Project’s Uthmani Quran, version 1.1, with its original copyright notice in the asset. The Arabic verses and unnumbered surah openings are reproduced verbatim. Surah names, verse counts and juz boundaries come from Tanzil Quran Metadata 1.0, © 2008–2009 Tanzil.info (CC BY). The app’s MIT license does not replace these terms. [Tanzil Project](https://tanzil.net/) · [Text terms](https://tanzil.net/docs/Text_License) · [Metadata](https://tanzil.net/docs/quran_metadata)
+
+Arabic verses use [Amiri Quran 1.003](https://github.com/aliftype/amiri/releases/tag/1.003), distributed under the [SIL Open Font License](assets/type/amiri-quran/OFL.txt).
+
+## Quran reading aids
+
+The Urdu wording is Fateh Muhammad Jalandhry’s translation (Tanzil edition `ur.jalandhry`), dated December 24, 2010. The bundled wording follows the source. Tanzil makes this edition available for non-commercial use. Other uses require permission from the translator or publisher. [Source and terms](https://tanzil.net/trans/)
+
+The English-letter transliteration comes from Risan’s Quran JSON project, edition `en`, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It is machine-generated. The app retains the wording and reindexes it by verse reference. The redistributed transliteration asset carries the same license. [Dataset and attribution](https://github.com/risan/quran-json#transliteration)

@@ -15,7 +15,9 @@ import 'guide_cover.dart';
 import 'city_guide.dart';
 import 'prayers.dart';
 import 'duas.dart';
+import 'quran.dart';
 import 'tawaf_ring.dart';
+import 'guided_tawaf.dart';
 
 const bridge = MethodChannel('umrah/journey');
 const ink = Color(0xff171717);
@@ -290,6 +292,17 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
       ),
       ListTile(
         contentPadding: EdgeInsets.zero,
+        leading: const Icon(Icons.auto_stories_outlined),
+        title: const Text('Quran'),
+        subtitle: const Text('Read offline and mark your place in each paraah'),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute<void>(builder: (_) => const QuranLibrary()),
+        ),
+      ),
+      ListTile(
+        contentPadding: EdgeInsets.zero,
         leading: const Icon(Icons.flight_takeoff_outlined),
         title: const Text('Airport to airport'),
         subtitle: const Text('Flights, hotels, transfers and worship'),
@@ -424,8 +437,45 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
       ],
     ),
   ];
+  List<Widget> guidedControls() {
+    final started = state['guidedStarted'] == true;
+    final showingDua = state['duaShown'] == true;
+    final paused = state['cuePaused'] == true;
+    final angle = state['estimatedAngle'] as num?;
+    return [
+      label('Guided Tawaf'),
+      Semantics(liveRegion: true, child: bodyText(status)),
+      if (showingDua || !started || status.startsWith('Lap '))
+        TawafDua(atBlackStone: !showingDua),
+      if (started && !paused && angle != null)
+        EstimatedTawafPosition(angle.toDouble()),
+      if (!started || showingDua || paused)
+        action(
+          !started
+              ? 'Confirm Black Stone to start'
+              : showingDua
+              ? 'Confirm lap at the Black Stone'
+              : 'Reconfirm Black Stone',
+          Icons.place_outlined,
+          () => act('confirmBlackStone'),
+        ),
+      if (started && !showingDua)
+        action(
+          'Confirm Rukn al-Yamani',
+          Icons.place_outlined,
+          () => act('confirmYamani'),
+        ),
+      if (started && !showingDua && state['yamaniCalibrated'] == true)
+        bodyText(
+          'A short vibration cues the dua stretch. Two vibrations mark a lap.',
+        ),
+      quiet('End Guided Tawaf', () => act('stop')),
+    ];
+  }
+
   List<Widget> tawaf() {
-    final tracking = mode == 'tawaf' || mode == 'practice';
+    final guided = mode == 'guided';
+    final tracking = guided || mode == 'tawaf' || mode == 'practice';
     final log = state['log'] as String? ?? '';
     if (focusCount) {
       return [
@@ -435,7 +485,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
         const SizedBox(height: 16),
         action('Add lap', Icons.add, laps < 7 ? () => act('adjust', 1) : null),
         quiet('Undo lap', laps > 0 ? () => act('adjust', -1) : null),
-        if (tracking) bodyText(status),
+        if (guided) ...guidedControls() else if (tracking) bodyText(status),
         OutlinedButton.icon(
           onPressed: () => setState(() => focusCount = false),
           icon: const Icon(Icons.close_fullscreen),
@@ -473,7 +523,9 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           MaterialPageRoute<void>(builder: (_) => const SaiCounter()),
         ),
       ),
-      if (tracking) ...[
+      if (guided)
+        ...guidedControls()
+      else if (tracking) ...[
         label(
           mode == 'practice' ? 'Outdoor practice' : 'Pocket test at the Kaaba',
         ),
@@ -487,14 +539,30 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
         ),
         quiet('End pocket test', () => act('stop')),
       ] else ...[
-        label('Pocket test'),
+        label('Guided Tawaf'),
         bodyText(
-          'At the Black Stone line, start and mark the line with a clear GPS fix. Walk counterclockwise and lock your phone. A vibration marks a detected circuit. Keep an independent count during testing.',
+          'Confirm the Black Stone and Rukn al-Yamani on your first lap to calibrate the cues. Use one level throughout the test. Keep an independent count and confirm corners manually if GPS is weak.',
         ),
         action(
-          'Start at the Kaaba',
+          'Start Guided Tawaf at the Kaaba',
           Icons.radar,
-          mode.isEmpty ? () => start('tawaf') : null,
+          mode.isEmpty ? () => start('guided') : null,
+        ),
+        ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.explore_outlined),
+          title: const Text('Kaaba practice'),
+          subtitle: const Text(
+            'Rehearse the route and feel both vibration cues',
+          ),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute<void>(
+              builder: (_) =>
+                  TawafPractice(play: (cue) => act('playTawafCue', cue)),
+            ),
+          ),
         ),
         ExpansionTile(
           key: const PageStorageKey('tawafPractice'),
@@ -503,7 +571,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           leading: const Icon(Icons.directions_walk),
           children: [
             bodyText(
-              'Outside, mark a loop center. Walk at least 40 m away, mark your starting line, then walk around the center with your phone in your pocket.',
+              'Choose an open walking area. Mark a loop center, walk at least 40 m away and mark the start line. Walk counterclockwise around the center with your phone locked. Expect one cue near the last quarter and two vibrations after the start line. This exercise tests the cues without using the Kaaba location.',
             ),
             quiet(
               'Start an outdoor practice',

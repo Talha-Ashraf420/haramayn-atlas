@@ -3,11 +3,13 @@ package app.umrah.umrah_companion
 import kotlin.math.*
 
 /** Signed angular travel around a fixed center. Screen orientation never enters the calculation. */
-class Circuit(private val centerLat: Double, private val centerLon: Double) {
+class Circuit(private val centerLat: Double, private val centerLon: Double, private val autoLap: Boolean = true) {
     private var previous: Double? = null
     private var last = 0L
-    private var travel = 0.0
-    private var lastRadius = 0.0
+    var travel = 0.0
+        private set
+    var lastRadius = 0.0
+        private set
     var interrupted = false
         private set
     enum class Event { WEAK, READY, MOVING, LAP, INTERRUPTED }
@@ -36,15 +38,34 @@ class Circuit(private val centerLat: Double, private val centerLon: Double) {
         last = now
         lastRadius = radius
         previous = angle
-        if (travel >= 360 - 1e-7) {
+        if (autoLap && travel >= 360 - 1e-7) {
             travel -= 360
             return Event.LAP
         }
         return Event.MOVING
     }
 
+    fun finishGuidedLap() { travel -= 360 }
+
     private fun interrupt(): Event {
         interrupted = true
         return Event.INTERRUPTED
+    }
+}
+
+/** Two consecutive readings must clear the line and their own angular uncertainty. */
+class TawafCueGate {
+    private var confirmations = 0
+
+    fun reset() { confirmations = 0 }
+
+    fun crossed(travel: Double, line: Double, radius: Double, accuracy: Double): Boolean {
+        val uncertainty = Math.toDegrees(asin((accuracy / radius).coerceAtMost(1.0)))
+        if (accuracy > 8 || travel < line + uncertainty + 1) {
+            reset()
+            return false
+        }
+        confirmations++
+        return confirmations >= 2
     }
 }

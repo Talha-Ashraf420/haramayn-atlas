@@ -3,7 +3,10 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-typedef SaveToolData = Future<bool> Function(Map<String, dynamic>);
+typedef SaveToolData = Future<bool> Function(
+  Map<String, dynamic>, {
+  bool haptic,
+});
 
 class SavedToolPanel extends StatefulWidget {
   final String name;
@@ -39,7 +42,7 @@ class _SavedToolPanelState extends State<SavedToolPanel> {
     }
   }
 
-  Future<bool> save(Map<String, dynamic> next) async {
+  Future<bool> save(Map<String, dynamic> next, {bool haptic = true}) async {
     if (busy || !mounted) return false;
     setState(() => busy = true);
     try {
@@ -49,7 +52,7 @@ class _SavedToolPanelState extends State<SavedToolPanel> {
       });
       if (mounted) {
         setState(() => data = next);
-        HapticFeedback.lightImpact();
+        if (haptic) HapticFeedback.lightImpact();
       }
       return true;
     } on PlatformException {

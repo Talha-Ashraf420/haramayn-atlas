@@ -25,6 +25,19 @@ To add an entry yourself, edit [library.json](assets/devotions/library.json). Th
 4. Put the verse or hadith reference in `source` and its direct link in `url`. Existing entries link to Quran.com or Sunnah.com. Include a numerical `count` only when the reference supports that number for that occasion. Otherwise omit it.
 5. Run `flutter test test/adhkar_library_test.dart` and include your source in the pull request so reviewers can check both the text and its use.
 
+## Update the Quran reader
+
+Keep the Arabic text and its copyright notice verbatim. Download Tanzil’s [Uthmani XML](https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=xml&marks=true&sajdah=true&tatweel=true&agree=true) and [metadata XML](https://tanzil.net/res/text/metadata/quran-data.xml). From the repository root, run the following with the paths to the downloaded files.
+
+```sh
+python3 tool/import_quran.py quran-uthmani.xml quran-data.xml
+flutter test test/quran_test.dart
+```
+
+The importer checks the surah counts and paraah boundaries. Unnumbered surah openings are displayed separately and excluded from recitation totals.
+
+To refresh the Quran reading aids, download the [numbered Urdu text](https://tanzil.net/trans/?transID=ur.jalandhry&type=txt-2) and [English transliteration](https://quran-json.risanb.com/transliteration/en/quran.json). Run `python3 tool/import_quran_readings.py urdu.txt roman.json`. The importer checks both sets of verse references against the bundled Arabic text before writing either asset.
+
 ## Update the public guide
 
 After changing the bundled library or app version, run `python3 tool/build_site.py` from the repository root. Include the updated pages in `docs/` in your pull request. GitHub Pages publishes that directory from `main`.

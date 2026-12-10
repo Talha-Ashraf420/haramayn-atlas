@@ -71,12 +71,15 @@ class MainActivity : FlutterActivity() {
                     result.success(mapOf("mode" to (if(interrupted) "" else saved),
                         "status" to (if(interrupted) "Session interrupted. Last count saved." else prefs.getString("status","")),
                         "laps" to prefs.getInt("laps",0),"log" to prefs.getString("log",""),
-                        "anchored" to JourneyService.anchored, "center" to prefs.getBoolean("centerSet",false), "lastMode" to prefs.getString("lastMode",""),
+                        "anchored" to JourneyService.anchored, "guidedStarted" to JourneyService.guidedStarted,
+                        "duaShown" to JourneyService.duaShown, "cuePaused" to JourneyService.cuePaused,
+                        "yamaniCalibrated" to JourneyService.yamaniCalibrated,
+                        "estimatedAngle" to JourneyService.estimatedAngle, "center" to prefs.getBoolean("centerSet",false), "lastMode" to prefs.getString("lastMode",""),
                         "stage" to prefs.getInt("stage",0)))
                 }
                 "start" -> {
                     val mode = call.arguments as? String
-                    if (mode !in listOf("road","practice","tawaf") || mode == null || JourneyService.live || pending != null) {
+                    if (mode !in listOf("road","practice","tawaf","guided") || mode == null || JourneyService.live || pending != null) {
                         result.error("session","Finish the current session before starting another.",null)
                     } else {
                         val need = mutableListOf<String>()
@@ -90,12 +93,22 @@ class MainActivity : FlutterActivity() {
                         }
                     }
                 }
-                "stop","anchor" -> {
+                "stop","anchor","confirmBlackStone","confirmYamani" -> {
                     if(JourneyService.live) startService(Intent(this,JourneyService::class.java).setAction(call.method))
+                    result.success(null)
+                }
+                "playTawafCue" -> {
+                    JourneyService.playCue(this, call.arguments == "lap")
                     result.success(null)
                 }
                 "adjust" -> {
                     val delta = call.arguments as? Int ?: 0
+                    if (JourneyService.live && prefs.getString("mode", "") == "guided") {
+                        startService(Intent(this, JourneyService::class.java)
+                            .setAction("correctGuided").putExtra("delta", delta))
+                        result.success(null)
+                        return@setMethodCallHandler
+                    }
                     val before = prefs.getInt("laps",0)
                     val n = (before + delta).coerceIn(0,7)
                     val time = SimpleDateFormat("HH:mm:ss",Locale.US).format(Date())

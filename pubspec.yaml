@@ -1,5 +1,5 @@
 name: umrah_companion
-description: "Haramayn Atlas helps pilgrims plan Umrah, follow the rites offline, count Tawaf and Sa‘i, and keep a prayer journal in Makkah and Madinah."
+description: "A free Umrah companion with Guided Tawaf, an offline Quran reader with Urdu and transliteration, and trip planning for Makkah and Madinah."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -61,7 +61,15 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+  fonts:
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/type/amiri-quran/AmiriQuran.ttf
   assets:
+    - assets/type/amiri-quran/OFL.txt
+    - assets/quran/uthmani.json
+    - assets/quran/urdu-jalandhry.json
+    - assets/quran/roman-en.json
     - assets/devotions/library.json
     - assets/brand/atlas-mark.png
     - assets/art/guide-cover.jpg

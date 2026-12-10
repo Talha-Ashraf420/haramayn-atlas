@@ -30,4 +30,17 @@ class CircuitTest {
         assertEquals(Circuit.Event.READY,sample(90,5))
         assertEquals(Circuit.Event.WEAK,sample(200,6,25.0))
     }
+    @Test fun guidedCueNeedsTwoPreciseFixesBeyondItsUncertainty() {
+        val gate = TawafCueGate()
+        assertFalse(gate.crossed(273.0, 270.0, 50.0, 5.0))
+        assertFalse(gate.crossed(280.0, 270.0, 50.0, 5.0))
+        assertFalse(gate.crossed(282.0, 270.0, 50.0, 10.0))
+        assertFalse(gate.crossed(283.0, 270.0, 50.0, 5.0))
+        assertTrue(gate.crossed(284.0, 270.0, 50.0, 5.0))
+        gate.reset()
+        assertFalse(gate.crossed(359.0, 360.0, 50.0, 5.0))
+        assertFalse(gate.crossed(368.0, 360.0, 50.0, 5.0))
+        assertTrue(gate.crossed(369.0, 360.0, 50.0, 5.0))
+    }
+
 }

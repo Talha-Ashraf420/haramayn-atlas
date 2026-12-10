@@ -2,9 +2,9 @@
 
 # Haramayn Atlas — offline Umrah guide and trip planner
 
-Haramayn Atlas is a free, open-source Umrah companion for iPhone and Android. Prepare for your trip to Makkah and Madinah, follow the seven-step Umrah guide, and keep count during Tawaf and Sa‘i. Between visits, find a dua for the moment or record the day’s prayers.
+Haramayn Atlas is a free, open-source Umrah companion for iPhone and Android. Plan your trip to Makkah and Madinah, rehearse the route with **Guided Tawaf**, and follow the duas during each circuit. Read all 30 paraahs in the **offline Quran reader** with Urdu translation, English-letter transliteration, and saved recitation progress.
 
-The guide, dua and adhkar library, prayer journal, itinerary and city directory work offline. Map tiles and walking directions need an internet connection.
+The seven-step Umrah guide, dua and adhkar library, prayer journal, itinerary and city directory also work offline. Map tiles and walking directions need an internet connection.
 
 [Explore the app](https://talha-ashraf420.github.io/haramayn-atlas/) · [Read the dua and adhkar library](https://talha-ashraf420.github.io/haramayn-atlas/duas/) · [Contribute](CONTRIBUTING.md)
 
@@ -22,6 +22,9 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 
 ## What you can do
 
+- Open **Tawaf → Kaaba practice** to rehearse the circuit and try both vibration cues. **Guided Tawaf** shows the dua from Rukn al-Yamani to the Black Stone and supports manual corner confirmation when GPS weakens. Automatic corner and lap cues are experimental.
+- Open **Guide → Quran** to read the complete Arabic Quran offline. Choose any of the 30 paraahs (juz), mark the last ayah you recited in that paraah, and resume at the next ayah. Each ayah includes an optional Urdu translation and English-letter transliteration. The reader marks ayahs as you scroll past them in order. Use Reading options to switch to manual marking or choose which reading aids appear. The index shows your totals by paraah and across the Quran. Progress stays on your device. [Text and index source](https://tanzil.net/)
+
 - Open **Guide → Airport to airport** to record outbound and return flights, transfers and separate hotel details for Makkah and Madinah. Choose either city first and resume your stage offline. At your hotel, pin the entrance to sort nearby amenities from there. The driver view shows only the hotel name and address.
 - See all five calculated prayer start times for either city, in Saudi time. The timetable uses [Adhan Dart](https://pub.dev/packages/adhan_dart) with Umm al-Qura parameters, a choice of Asr calculation and a manual Ramadan Isha setting for the selected date. Confirm local mosque and congregation times separately.
 
@@ -31,7 +34,6 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 - Attach a shopping checklist to a stop, find nearby amenities and open walking directions on the in-app map. Online tiles and walking directions need a network connection. Route requests send the start and destination coordinates to the routing service.
 - Search the offline dua and adhkar library by occasion, Arabic wording, transliteration, English or Urdu. Bookmark entries, count a recitation, or save a personal prayer on the device. The collection lives in [library.json](assets/devotions/library.json).
 - Follow the Umrah rites, browse optional amaal with references, and record prayers on a calendar.
-- Try the manual Tawaf counter, experimental GPS circuit detection and Dhul Hulayfah road reminders.
 
 ## Contribute
 
@@ -50,13 +52,15 @@ For a physical iPhone, select your own team in Xcode or put `DEVELOPMENT_TEAM = 
 
 ## Test a locked-pocket session outdoors
 
-1. Open Tawaf → Start an outdoor practice. Allow precise location and notifications. Wait for a GPS fix.
+1. Open **Tawaf → Practise near home → Start an outdoor practice**. Allow precise location and notifications. Wait for a GPS fix.
 2. Stand at the center of an open area and mark the loop center.
 3. Walk at least 40 metres away. Pick a visible landmark and mark the start line there.
 4. Lock the screen and walk a counterclockwise circuit around the center, passing the landmark. Keep a separate count. Continue a few metres past the landmark to allow a fix on its far side.
-5. Compare the counter and timestamps to your independent record. Use Copy test log before starting another session.
+5. Expect one vibration near the last quarter of the practice loop and two after the start line. Compare the counter and timestamps to your independent record. Use **Copy test log** before starting another session.
 
-At the Kaaba, select Start at the Kaaba and mark the start line when aligned with the Black Stone. Automatic counts are experimental. Detection uses the signed change in position around a center and rejects poor GPS fixes. It does not use phone orientation or infer indoor laps from steps. Marking the line is deliberate. A long loss of good positioning pauses inference until the user verifies the count and marks the start line again. Only the session count, event log, and marked practice center are kept locally. There is no background tracking outside a started session.
+At the Kaaba, choose **Start Guided Tawaf at the Kaaba**, confirm when aligned with the Black Stone, and confirm Rukn al-Yamani when you reach it on your first lap. The app learns that line if GPS is precise enough. The dua from that corner to the Black Stone appears in Arabic, transliteration and Urdu. GPS estimates use signed angle and consecutive reliable fixes. Keep to the same level for the test. If GPS pauses, confirm the corners manually or correct your count with **Add lap** and **Undo lap**. Keep an independent count while testing. The Kaaba diagram rehearsal works offline and does not start location tracking.
+
+The app uses native iOS and Android vibration APIs for the pocket cues. Delivery depends on hardware and haptic settings. Test the cue pattern with the screen locked outdoors before using it at the Kaaba. Exact corner detection and lock-screen haptics at the venue still need field testing.
 
 ## Meeqat
 

@@ -57,14 +57,18 @@ groups = list(dict.fromkeys(d["group"] for d in data))
 def group_links(prefix):
     return '<ul class="groups">' + ''.join(f'<li><a href="{prefix}{slug(g)}/">{escape(g)}</a></li>' for g in groups) + '</ul>'
 
-page("", "Haramayn Atlas | Offline Umrah guide and trip planner",
-     "A free Umrah companion for iPhone and Android. Follow the rites offline, count Tawaf and Sa‘i, record daily prayers and find places in Makkah and Madinah.",
-     f'''<section class="hero"><div><p class="eyebrow">Android &amp; iOS · Open source</p><h1>Haramayn Atlas</h1><p class="lead">An offline Umrah guide and trip planner for Makkah and Madinah.</p><p>Follow the rites, keep count during Tawaf and Sa‘i, and record your five daily prayers. Keep your duas, hotel details and itinerary close even when you’re offline.</p>
+page("", "Haramayn Atlas | Guided Tawaf and offline Quran",
+     "A free Umrah companion for iPhone and Android with Guided Tawaf, an offline Quran reader with Urdu and transliteration, and trip planning for Makkah and Madinah.",
+     f'''<section class="hero"><div><p class="eyebrow">Android &amp; iOS · Open source</p><h1>Haramayn Atlas</h1><p class="lead">An offline Umrah guide and trip planner for Makkah and Madinah.</p><p>Practise the Tawaf route, follow its duas, and read all 30 paraahs of the Quran offline. Keep your prayer journal, hotel details and itinerary on your phone.</p>
 <a class="button" href="duas/">Read the dua library</a> <a href="{REPO}#run-locally">Build the app from source</a></div><img src="images/umrah-guide.jpg" width="1280" height="853" alt="Illustration from the Umrah rites guide"></section>
+<section id="worship" aria-labelledby="worship-title"><h2 id="worship-title">Guided Tawaf and the Quran reader</h2><div class="cards">
+<section><h3>Guided Tawaf</h3><p>Rehearse on a Kaaba diagram and try one vibration for the dua stretch or two for a lap. Confirm corners manually when GPS is weak. Automatic cues are experimental.</p><a href="{REPO}#test-a-locked-pocket-session-outdoors">How to test pocket cues</a></section>
+<section><h3>Offline Quran reader</h3><p>Find any of the 30 paraahs. Read each ayah in Arabic with Urdu translation and English-letter transliteration. Mark your progress as you scroll and resume at the next unread ayah.</p></section>
+</div></section>
 <section id="screenshots" aria-labelledby="screens-title"><h2 id="screens-title">Inside the app</h2><p>Select an iPhone screenshot to see it full size.</p><div class="screenshots">{screenshot_gallery()}</div><small>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</small></section>
 <h2>Plan a day in Makkah or Madinah</h2><div class="cards"><section><h3>Flights and hotels</h3><p>Save return flights, transfers and separate hotel cards. Show the Arabic hotel address to a driver or send your family a day plan.</p></section>
 <section><h3>City guide and ziyarat</h3><p>Browse local amenities, shops and places to visit offline. Pin your hotel entrance to sort places by distance. Walking directions need internet.</p></section>
-<section><h3>Prayer and Umrah rites</h3><p>See calculated prayer start times, log the five prayers and follow the rites with manual Tawaf and Sa‘i counters. Mosque congregation times can differ.</p></section></div>
+<section><h3>Prayer and Umrah rites</h3><p>See calculated prayer start times, log the five prayers and follow the rites with Tawaf and Sa‘i counters. Mosque congregation times can differ.</p></section></div>
 <h2>Find a dua for the moment</h2><p>Browse {len(data)} entries with Arabic, transliteration, English and Urdu meanings, and links to the Qur’an or hadith.</p>{group_links("duas/")}''',"MobileApplication")
 page("duas/", "Umrah duas and daily adhkar in Arabic, English and Urdu | Haramayn Atlas",
      "Browse the Haramayn Atlas library by occasion, including travel, morning and evening, after prayer and bedtime. Each entry links to its source.",

@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:umrah_companion/main.dart';
@@ -69,6 +70,88 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('6 / 7'), findsOneWidget);
       expect(pulses, ['HapticFeedbackType.lightImpact']);
+    },
+  );
+  testWidgets(
+    'Guided Tawaf rehearses both cues and offers manual corner confirmation',
+    (tester) async {
+      final cues = <Object?>[];
+      final messenger =
+          TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+      var mode = '';
+      var started = false;
+      var dua = false;
+      var laps = 0;
+      messenger.setMockMethodCallHandler(bridge, (call) async {
+        switch (call.method) {
+          case 'state':
+            return {
+              'mode': mode,
+              'guidedStarted': started,
+              'duaShown': dua,
+              'cuePaused': true,
+              'laps': laps,
+              'status': 'GPS weak.',
+            };
+          case 'start':
+            mode = call.arguments as String;
+          case 'confirmBlackStone':
+            if (dua) laps++;
+            started = true;
+            dua = false;
+          case 'confirmYamani':
+            dua = true;
+          case 'playTawafCue':
+            cues.add(call.arguments);
+        }
+        return null;
+      });
+      addTearDown(() => messenger.setMockMethodCallHandler(bridge, null));
+
+      Future<void> tapButton(String name) async {
+        final button = find.text(name);
+        if (button.evaluate().isEmpty) {
+          final scroll = find
+              .descendant(
+                of: find.byType(ListView).first,
+                matching: find.byType(Scrollable),
+              )
+              .first;
+          await tester.scrollUntilVisible(button, 250, scrollable: scroll);
+        }
+        await tester.ensureVisible(button);
+        await tester.pumpAndSettle();
+        await tester.tap(button);
+        await tester.pump(const Duration(milliseconds: 240));
+        await tester.pumpAndSettle();
+      }
+
+      await tester.runAsync(
+        () => rootBundle.loadString('assets/devotions/library.json'),
+      );
+      await tester.pumpWidget(const Companion());
+      await tester.pumpAndSettle();
+      await tapButton('Tawaf');
+      await tapButton('Kaaba practice');
+      expect(find.text('At the Black Stone'), findsOneWidget);
+      await tapButton('Next checkpoint');
+      await tapButton('Next checkpoint');
+      expect(cues, ['dua']);
+      await tapButton('Next checkpoint');
+      expect(cues, ['dua', 'lap']);
+      expect(mode, isEmpty);
+
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tapButton('Start Guided Tawaf at the Kaaba');
+      await tapButton('Confirm Black Stone to start');
+      expect(laps, 0);
+      await tapButton('Confirm Rukn al-Yamani');
+      expect(dua, isTrue);
+      expect(find.text('Confirm lap at the Black Stone'), findsOneWidget);
+      await tapButton('Confirm lap at the Black Stone');
+      expect(laps, 1);
+      expect(find.text('Confirm Rukn al-Yamani'), findsOneWidget);
     },
   );
 }
