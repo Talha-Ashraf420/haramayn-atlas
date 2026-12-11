@@ -61,7 +61,10 @@ void main() {
       final shopSearch = find.widgetWithText(TextField, 'Search shops');
       await t.enterText(shopSearch, 'Abraj Hypermarket');
       await t.pumpAndSettle();
-      expect(find.text('Abraj Hypermarket'), findsOneWidget);
+      expect(
+        find.widgetWithText(ListTile, 'Abraj Hypermarket'),
+        findsOneWidget,
+      );
       await t.enterText(shopSearch, 'Definitely Not A Real Makkah Shop');
       await t.pumpAndSettle();
       const noMatches = 'No matching places. Try another category or search.';
