@@ -97,10 +97,9 @@ void main() {
       final visits = TripPlan.decode(stored).days[1].items;
       expect(visits[2].stop?.category, 'Pharmacies');
       expect(visits[2].stop?.city, 'Makkah');
-      await tap('Map � Pharmacies');
+      await tap('Map · Pharmacies');
       expect(find.text('Makkah map'), findsOneWidget);
       expect(find.byTooltip('Close details'), findsOneWidget);
     },
   );
 }
-
