@@ -58,11 +58,17 @@ void main() {
       await t.pumpAndSettle();
       await tap('Trip planner');
       await tap('Shopping & amenities');
-      await t.enterText(
-        find.widgetWithText(TextField, 'Search shops'),
-        'Abraj Hypermarket',
-      );
+      final shopSearch = find.widgetWithText(TextField, 'Search shops');
+      await t.enterText(shopSearch, 'Abraj Hypermarket');
       await t.pumpAndSettle();
+      expect(find.text('Abraj Hypermarket'), findsOneWidget);
+      await t.enterText(shopSearch, 'Definitely Not A Real Makkah Shop');
+      await t.pumpAndSettle();
+      const noMatches = 'No matching places. Try another category or search.';
+      expect(find.text(noMatches), findsOneWidget);
+      await t.enterText(shopSearch, '');
+      await t.pumpAndSettle();
+      expect(find.text(noMatches), findsNothing);
       await tap('Abraj Hypermarket');
       final field = find.widgetWithText(TextField, 'Shopping checklist');
       await t.ensureVisible(field);
@@ -91,9 +97,10 @@ void main() {
       final visits = TripPlan.decode(stored).days[1].items;
       expect(visits[2].stop?.category, 'Pharmacies');
       expect(visits[2].stop?.city, 'Makkah');
-      await tap('Map · Pharmacies');
+      await tap('Map � Pharmacies');
       expect(find.text('Makkah map'), findsOneWidget);
       expect(find.byTooltip('Close details'), findsOneWidget);
     },
   );
 }
+
