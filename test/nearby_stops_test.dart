@@ -58,11 +58,20 @@ void main() {
       await t.pumpAndSettle();
       await tap('Trip planner');
       await tap('Shopping & amenities');
-      await t.enterText(
-        find.widgetWithText(TextField, 'Search shops'),
-        'Abraj Hypermarket',
-      );
+      final shopSearch = find.widgetWithText(TextField, 'Search shops');
+      await t.enterText(shopSearch, 'Abraj Hypermarket');
       await t.pumpAndSettle();
+      expect(
+        find.widgetWithText(ListTile, 'Abraj Hypermarket'),
+        findsOneWidget,
+      );
+      await t.enterText(shopSearch, 'Definitely Not A Real Makkah Shop');
+      await t.pumpAndSettle();
+      const noMatches = 'No matching places. Try another category or search.';
+      expect(find.text(noMatches), findsOneWidget);
+      await t.enterText(shopSearch, '');
+      await t.pumpAndSettle();
+      expect(find.text(noMatches), findsNothing);
       await tap('Abraj Hypermarket');
       final field = find.widgetWithText(TextField, 'Shopping checklist');
       await t.ensureVisible(field);
